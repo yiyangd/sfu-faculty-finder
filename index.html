@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>SFU 中文背景线索教师索引</title>
+    <title>SFU 中文/华语背景线索教师索引</title>
     <meta
       name="description"
-      content="A searchable static index of SFU faculty profiles with public Chinese-language or China/HK/Taiwan background signals."
+      content="A searchable static index of SFU faculty profiles with public Chinese-language, Chinese-name, China/Hong Kong/Taiwan, or Huayu-related public signals."
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
@@ -22,14 +22,16 @@
         <div class="hero__shade"></div>
         <div class="hero__content">
           <p class="eyebrow">SFU public faculty index</p>
-          <h1>SFU 中文背景线索教师索引</h1>
+          <h1>SFU 中文/华语背景线索教师索引</h1>
           <p class="subtitle">
-            面向准备进入大学的学生：按学科、职位和研究方向快速浏览 SFU 公开教师资料。
+            面向准备进入大学的学生：按学院、专业、职位、研究方向和课程快速浏览 SFU 公开教师资料。
           </p>
           <div class="hero-stats" aria-label="数据概览">
             <span><strong id="stat-total">0</strong> 位教师</span>
-            <span><strong id="stat-public">0</strong> 条公开线索</span>
-            <span><strong id="stat-disciplines">0</strong> 个学科</span>
+            <span><strong id="stat-public">0</strong> 条公开资料线索</span>
+            <span><strong id="stat-candidate">0</strong> 位候选</span>
+            <span><strong id="stat-faculties">0</strong> 个学院</span>
+            <span><strong id="stat-departments">0</strong> 个部门</span>
           </div>
         </div>
       </header>
@@ -42,18 +44,26 @@
               <input
                 id="searchInput"
                 type="search"
-                placeholder="姓名、研究方向、课程、学院..."
+                placeholder="姓名、研究方向、课程、学院、部门..."
                 autocomplete="off"
               />
             </label>
             <button id="resetButton" class="ghost-button" type="button">重置</button>
           </div>
 
-          <div id="disciplineTabs" class="tabs" aria-label="按学科筛选"></div>
+          <div id="disciplineTabs" class="tabs" aria-label="按学科快速筛选"></div>
 
           <div class="filters">
             <label>
-              <span>Title</span>
+              <span>Faculty</span>
+              <select id="facultyFilter"></select>
+            </label>
+            <label>
+              <span>Department</span>
+              <select id="departmentFilter"></select>
+            </label>
+            <label>
+              <span>Title / Rank</span>
               <select id="rankFilter"></select>
             </label>
             <label>
@@ -63,19 +73,23 @@
             <label>
               <span>排序</span>
               <select id="sortSelect">
-                <option value="discipline">学科优先</option>
+                <option value="faculty">学院/部门优先</option>
                 <option value="name">姓名 A-Z</option>
-                <option value="rank">Title</option>
+                <option value="rank">Title / Rank</option>
+                <option value="status">确认状态</option>
               </select>
             </label>
           </div>
         </section>
 
         <section class="data-note" aria-label="数据说明">
-          <strong>数据边界</strong>
-          <span>
-            本页只整理公开资料中的姓名、教育/工作线索、研究方向和课程信息，不收集年龄，也不把姓名推断写成身份事实。
-          </span>
+          <div>
+            <strong>数据说明</strong>
+            <p>
+              本页只整理公开资料中的姓名、教育/工作线索、研究方向、课程和主页链接；它不是族裔或身份认证。仅有姓名线索的记录会标为“候选”或“待人工确认”，不收集年龄。
+            </p>
+          </div>
+          <a href="#coverage">查看检索覆盖</a>
         </section>
 
         <section class="results-bar" aria-live="polite">
@@ -89,7 +103,18 @@
         <section id="cards" class="faculty-grid" aria-label="教师卡片"></section>
         <section id="emptyState" class="empty-state" hidden>
           <h2>没有匹配结果</h2>
-          <p>可以减少关键词，或切换到“全部”学科后再筛选。</p>
+          <p>可以减少关键词，或切换到“全部”后再筛选。</p>
+        </section>
+
+        <section id="coverage" class="coverage-section" aria-label="检索覆盖">
+          <div class="section-heading">
+            <div>
+              <p class="small-label">Coverage</p>
+              <h2>学院/部门检索清单</h2>
+            </div>
+            <div id="coverageSummary" class="coverage-summary"></div>
+          </div>
+          <div id="coverageList" class="coverage-list"></div>
         </section>
       </main>
     </div>

@@ -1,6 +1,6 @@
-# SFU 中文背景线索教师索引
+# SFU 中文/华语背景线索教师索引
 
-这是一个纯静态网站：页面在浏览器里读取 `data/faculty.json`，然后完成搜索、筛选和卡片渲染。
+这是一个静态网站，用来汇总 SFU 全校范围内公开资料中带有中文/华语背景线索的教师信息。页面会读取 `data/faculty.json`，并在浏览器里完成搜索、筛选、统计和卡片渲染。
 
 ## 本地运行
 
@@ -16,45 +16,47 @@ python -m http.server 5173
 http://localhost:5173
 ```
 
-## 部署到 GitHub Pages
+## 数据维护
 
-这个文件夹已经包含 `.github/workflows/pages.yml`。推送到 GitHub 后，在仓库的 Settings -> Pages 里确认 Source 使用 GitHub Actions。之后每次 push 到 `main` 分支都会自动部署。
+主要数据在 `data/faculty.json`：
 
-如果使用命令行：
+- `faculty`：教师卡片数据。
+- `coverage`：学院/部门检索覆盖清单。
+- `meta`：数据说明、更新时间和状态定义。
 
-```powershell
-git remote add origin https://github.com/<你的GitHub用户名>/sfu-faculty-finder.git
-git push -u origin main
-```
-
-部署完成后，GitHub Actions 页面会显示网站 URL，通常是：
-
-```text
-https://<你的GitHub用户名>.github.io/sfu-faculty-finder/
-```
-
-## 维护数据
-
-编辑 `data/faculty.json` 里的 `faculty` 数组即可新增、修改或删除老师。建议每条记录至少保留：
+新增老师时建议至少填写：
 
 - `name`
 - `title`
 - `rank`
+- `faculty`
 - `department`
 - `discipline`
 - `researchKeywords`
 - `labSummary`
 - `email`
 - `sfuUrl`
+- `labUrl` 或 `personalUrl`
 - `courses`
 - `status`
 - `basis`
 - `sources`
+- `lastChecked`
 
 `status` 推荐只使用：
 
-- `public-signal`：公开资料有中文名、中国大陆/香港/台湾教育或工作线索
-- `candidate`：候选，需要人工确认
-- `review`：资料不足，待确认
+- `public-signal`：公开资料有中文名/拼音名、中国大陆/香港/台湾教育经历，或明确中文/华语/中国相关研究、履历线索。
+- `candidate`：公开姓名或页面信息提示可能相关，但需要人工复核。
+- `review`：资料不足或页面结构不完整，待人工确认。
 
 请继续避免收集年龄，也不要把姓名推断写成身份事实。
+
+## GitHub Pages
+
+当前仓库使用 GitHub Pages 的 branch 模式发布：
+
+- Branch: `main`
+- Folder: `/ (root)`
+- Live URL: `https://yiyangd.github.io/sfu-faculty-finder/`
+
+因此推送到 `main` 后，GitHub Pages 会从仓库根目录更新静态网站。

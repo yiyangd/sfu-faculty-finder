@@ -2,662 +2,16 @@
   "meta": {
     "name": "SFU public faculty profile index",
     "lastUpdated": "2026-07-06",
-    "scope": "First-pass directory of SFU faculty with public Chinese-language, Chinese-name, or China/HK/Taiwan education/background signals. This is not an identity claim.",
+    "scope": "All-school first-pass index of SFU faculty profiles with public Chinese-language, Chinese-name, China/Hong Kong/Taiwan education/work/research, or related public signals. This is not an identity claim.",
+    "directorySource": "https://www.sfu.ca/programs/faculties-departments.html",
+    "dataNote": "Records are based on public SFU pages and linked public profiles. Surname/name signals are treated as candidates only and should be manually confirmed before student advising use.",
     "statusDefinitions": {
-      "public-signal": "已公开确认：公开资料显示中文名、中文拼音名，或中国大陆/香港/台湾教育与工作线索。",
-      "candidate": "候选：姓名或公开页面线索提示可能相关，但需要人工确认。",
-      "review": "待人工确认：资料不足，保留用于后续核验。"
+      "public-signal": "公开资料线索：官方资料显示中文名/拼音名、中国大陆/香港/台湾教育经历，或研究/履历中有明确华语、中文、中国/港台相关公开线索。",
+      "candidate": "候选：公开姓名或页面信息提示可能相关，但没有足够资料确认；需要人工复核。",
+      "review": "待人工确认：资料不足或页面结构不完整，保留用于后续核验。"
     }
   },
   "faculty": [
-    {
-      "id": "mo-chen",
-      "name": "Mo Chen",
-      "title": "Associate Professor | Canada CIFAR AI Chair",
-      "rank": "Associate Professor",
-      "department": "School of Computing Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Computing Science",
-      "researchKeywords": ["Robotics", "Multi-robot systems", "Control theory", "Motion planning", "Safety-critical systems", "Optimization"],
-      "labSummary": "Works on safe autonomous systems, multi-robot planning, control, and computational methods for robotics.",
-      "email": "mochen@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/mo-chen.html",
-      "labUrl": "https://sfumars.com/",
-      "courses": ["Summer 2026 CMPT 415 Special Research Projects", "Fall 2026 CMPT 410 Machine Learning", "Fall 2026 CMPT 726 Machine Learning"],
-      "status": "candidate",
-      "basis": "姓名与公开主页线索；官方 profile 未直接说明中文背景，建议人工确认。",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/mo-chen.html"}]
-    },
-    {
-      "id": "ke-li",
-      "name": "Ke Li",
-      "title": "Assistant Professor | Visual Computing Research Chair | Canada CIFAR AI Chair",
-      "rank": "Assistant Professor",
-      "department": "School of Computing Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Computing Science",
-      "researchKeywords": ["Machine learning", "Deep learning", "Generative models", "Meta-learning", "Reinforcement learning", "Computer vision"],
-      "labSummary": "Studies machine learning and visual computing, including generative models, deep learning, and computer vision.",
-      "email": "keli@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/keli.html",
-      "labUrl": "https://www.sfu.ca/~keli/",
-      "courses": ["Fall 2026 CMPT 495 Software Systems Capstone Project II", "Fall 2026 CMPT 983 Special Topics in Artificial Intelligence"],
-      "status": "candidate",
-      "basis": "姓名与公开主页线索；官方 profile 未直接说明中文背景，建议人工确认。",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/keli.html"}]
-    },
-    {
-      "id": "linyi-li",
-      "name": "Linyi Li",
-      "title": "Assistant Professor",
-      "rank": "Assistant Professor",
-      "department": "School of Computing Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Computing Science",
-      "researchKeywords": ["Deep learning", "Trustworthy machine learning", "Computer security", "Large language models", "Software engineering"],
-      "labSummary": "Focuses on trustworthy AI, large language models, computer security, and software engineering.",
-      "email": "linyi_li@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/linyi-li.html",
-      "labUrl": "https://linyil.com/",
-      "courses": ["Summer 2026 CMPT 419 Special Topics in Artificial Intelligence", "Summer 2026 CMPT 983 Special Topics in Artificial Intelligence"],
-      "status": "public-signal",
-      "basis": "SFU profile lists B.Eng. from Tsinghua University, Beijing, China.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/linyi-li.html"}]
-    },
-    {
-      "id": "jiangchuan-liu",
-      "name": "Jiangchuan (JC) Liu",
-      "title": "Professor | Canadian Academy of Engineering / IEEE / NSERC E.W.R. Steacie Memorial Fellow / RSC Fellow",
-      "rank": "Professor",
-      "department": "School of Computing Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Computing Science",
-      "researchKeywords": ["Internet architecture", "Networking", "Multimedia systems", "Cloud computing", "Big data networking", "Wireless mobile networking"],
-      "labSummary": "Researches large-scale networked systems, multimedia content distribution, mobile networking, cloud, and social systems.",
-      "email": "jcliu@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/jcl-iu.html",
-      "labUrl": "https://www.cs.sfu.ca/~jcliu/",
-      "courses": ["Fall 2026 CMPT 365 Multimedia Systems", "Fall 2026 CMPT 820 Multimedia Systems"],
-      "status": "public-signal",
-      "basis": "SFU profile lists B.Eng. from Tsinghua University, Beijing, China, and PhD from HKUST.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/jcl-iu.html"}]
-    },
-    {
-      "id": "hang-ma",
-      "name": "Hang Ma",
-      "title": "Assistant Professor",
-      "rank": "Assistant Professor",
-      "department": "School of Computing Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Computing Science",
-      "researchKeywords": ["Artificial intelligence", "Robotics", "Multi-agent systems", "Machine learning", "Intelligent systems"],
-      "labSummary": "Works on AI and robotics, especially multi-agent and multi-robot systems.",
-      "email": "hangma@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/hangma.html",
-      "labUrl": "https://www.cs.sfu.ca/~hangma/",
-      "courses": ["Fall 2026 CMPT 310 Introduction to Artificial Intelligence"],
-      "status": "public-signal",
-      "basis": "SFU profile lists B.Eng. from Zhejiang University, China.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/hangma.html"}]
-    },
-    {
-      "id": "zhengjie-miao",
-      "name": "Zhengjie Miao",
-      "title": "Assistant Professor",
-      "rank": "Assistant Professor",
-      "department": "School of Computing Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Computing Science",
-      "researchKeywords": ["Database systems", "Data management", "Data curation", "Data integration", "Data provenance"],
-      "labSummary": "Studies database systems and data management, including curation, integration, and provenance.",
-      "email": "zhengjie_miao@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/zhengjie_miao.html",
-      "labUrl": "https://www.miaozhengjie.com/",
-      "courses": [],
-      "status": "public-signal",
-      "basis": "SFU profile lists B.S. from Peking University, China.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/zhengjie_miao.html"}]
-    },
-    {
-      "id": "xuebin-jason-peng",
-      "name": "Xue Bin Jason Peng",
-      "title": "Assistant Professor | Visual Computing Research Chair | Canada CIFAR AI Chair",
-      "rank": "Assistant Professor",
-      "department": "School of Computing Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Computing Science",
-      "researchKeywords": ["Reinforcement learning", "Computer animation", "Robotic locomotion", "Motion control", "Computer graphics"],
-      "labSummary": "Develops reinforcement learning and motion-control methods for animated and robotic characters.",
-      "email": "xbpeng@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html",
-      "labUrl": "https://xbpeng.github.io/",
-      "courses": ["Summer 2026 CMPT 894 Directed Reading", "Fall 2026 CMPT 361 Introduction to Visual Computing"],
-      "status": "candidate",
-      "basis": "Public profile includes a Chinese pinyin-style name; official profile does not directly state background.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html"}]
-    },
-    {
-      "id": "ke-wang",
-      "name": "Ke Wang",
-      "title": "Professor",
-      "rank": "Professor",
-      "department": "School of Computing Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Computing Science",
-      "researchKeywords": ["Data mining", "Massive datasets", "Biological data", "Graph data", "Network data", "Data privacy"],
-      "labSummary": "Works on data mining, privacy, information retrieval, and graph/network data analysis.",
-      "email": "wangk@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/wangk.html",
-      "labUrl": "https://www.cs.sfu.ca/~wangk/",
-      "courses": ["Fall 2026 CMPT 419 Special Topics in Artificial Intelligence", "Fall 2026 CMPT 983 Special Topics in Artificial Intelligence"],
-      "status": "candidate",
-      "basis": "姓名线索；官方 profile 未直接说明中文背景，建议人工确认。",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/wangk.html"}]
-    },
-    {
-      "id": "tao-wang",
-      "name": "Tao Wang",
-      "title": "Assistant Professor",
-      "rank": "Assistant Professor",
-      "department": "School of Computing Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Computing Science",
-      "researchKeywords": ["Computer security", "Privacy", "Anonymity networks", "Traffic analysis", "Privacy-enhancing technologies"],
-      "labSummary": "Researches computer security and privacy, including anonymity networks and traffic analysis.",
-      "email": "taowang@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/taowang.html",
-      "labUrl": "https://www.cs.sfu.ca/~taowang",
-      "courses": ["Summer 2026 CMPT 403 System Security and Privacy", "Summer 2026 CMPT 479 Special Topics in Computing Systems", "Summer 2026 CMPT 982 Special Topics in Networks and Systems"],
-      "status": "candidate",
-      "basis": "姓名线索；官方 profile 未直接说明中文背景，建议人工确认。",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/taowang.html"}]
-    },
-    {
-      "id": "tianzheng-wang",
-      "name": "Tianzheng Wang",
-      "title": "Associate Professor | Dual Degree and Partnerships Programs Director",
-      "rank": "Associate Professor",
-      "department": "School of Computing Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Computing Science",
-      "researchKeywords": ["Database systems", "Transaction processing", "Synchronization", "Parallel computing", "Distributed computing", "Embedded systems"],
-      "labSummary": "Builds database and systems infrastructure for transaction processing, synchronization, and parallel/distributed computing.",
-      "email": "tzwang@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/tzwang.html",
-      "labUrl": "https://www.cs.sfu.ca/~tzwang/",
-      "courses": ["Summer 2026 CMPT 496 Directed Studies", "Fall 2026 CMPT 454 Database Systems II", "Fall 2026 CMPT 984 Special Topics in Databases, Data Mining, Computational Biology"],
-      "status": "candidate",
-      "basis": "姓名线索；官方 profile 未直接说明中文背景，建议人工确认。",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/tzwang.html"}]
-    },
-    {
-      "id": "yuepeng-wang",
-      "name": "Yuepeng Wang",
-      "title": "Assistant Professor",
-      "rank": "Assistant Professor",
-      "department": "School of Computing Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Computing Science",
-      "researchKeywords": ["Program synthesis", "Program verification", "Programming languages", "Formal methods", "Compilers"],
-      "labSummary": "Studies programming languages and formal methods for synthesis, verification, and compiler-related systems.",
-      "email": "yuepeng@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/yuepeng.html",
-      "labUrl": "https://www.cs.sfu.ca/~yuepeng/",
-      "courses": [],
-      "status": "public-signal",
-      "basis": "SFU profile lists B.E. from University of Science and Technology of China.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/yuepeng.html"}]
-    },
-    {
-      "id": "jianliang-wu",
-      "name": "Jianliang Wu",
-      "title": "Assistant Professor",
-      "rank": "Assistant Professor",
-      "department": "School of Computing Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Computing Science",
-      "researchKeywords": ["Systems security", "Privacy", "Formal analysis", "Machine learning security", "Network security"],
-      "labSummary": "Works at the intersection of systems security, formal analysis, and machine-learning security and privacy.",
-      "email": "wujl@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/wujl.html",
-      "labUrl": "https://allenjlw.github.io/",
-      "courses": ["Summer 2026 CMPT 201 Systems Programming", "Fall 2026 CMPT 403 System Security and Privacy"],
-      "status": "public-signal",
-      "basis": "SFU profile lists MSc and BSc from Shandong University.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/wujl.html"}]
-    },
-    {
-      "id": "xingdong-yang",
-      "name": "Xingdong Yang",
-      "title": "Associate Professor | Visual Computing Research Chair",
-      "rank": "Associate Professor",
-      "department": "School of Computing Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Computing Science",
-      "researchKeywords": ["Human-computer interaction", "Mobile computing", "Visual computing", "Interactive systems"],
-      "labSummary": "Researches human-computer interaction and interactive systems, especially mobile and visual computing.",
-      "email": "xingdong_yang@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xingdong_yang.html",
-      "labUrl": "https://www.sfu.ca/~xingdong/",
-      "courses": ["Fall 2026 CMPT 263 Introduction to Human-Centered Computing", "Fall 2026 CMPT 985 Special Topics in Graphics, HCI, Visualization, Vision, Multimedia"],
-      "status": "candidate",
-      "basis": "姓名线索；官方 profile 未直接说明中文背景，建议人工确认。",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xingdong_yang.html"}]
-    },
-    {
-      "id": "kangkang-yin",
-      "name": "KangKang Yin",
-      "title": "Associate Professor",
-      "rank": "Associate Professor",
-      "department": "School of Computing Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Computing Science",
-      "researchKeywords": ["Computer animation", "Computer graphics", "Humanoid robotics", "Machine learning", "Multimedia analysis"],
-      "labSummary": "Combines graphics, animation, robotics, and machine learning for movement and multimedia analysis.",
-      "email": "kkyin@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/kkyin.html",
-      "labUrl": "https://www.cs.sfu.ca/~kkyin/",
-      "courses": ["Fall 2026 CMPT 466 Animation"],
-      "status": "public-signal",
-      "basis": "SFU profile lists MSc and BSc from Zhejiang University, China.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/kkyin.html"}]
-    },
-    {
-      "id": "richard-hao-zhang",
-      "name": "Richard (Hao) Zhang",
-      "title": "Distinguished Professor | IEEE Fellow | SIGGRAPH Academy Member",
-      "rank": "Distinguished Professor",
-      "department": "School of Computing Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Computing Science",
-      "researchKeywords": ["Geometry processing", "Computer graphics", "Shape modelling", "Shape analysis", "Computer animation"],
-      "labSummary": "Leads research in computer graphics, geometry processing, shape modelling, and shape analysis.",
-      "email": "haoz@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/haoz.html",
-      "labUrl": "https://www.cs.sfu.ca/~haoz/",
-      "courses": ["Fall 2026 CMPT 464 Geometric Modelling in Computer Graphics", "Fall 2026 CMPT 764 Geometric Modelling in Computer Graphics"],
-      "status": "candidate",
-      "basis": "Public profile includes the name Hao; official profile does not directly state background.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/haoz.html"}]
-    },
-    {
-      "id": "siqi-zhou",
-      "name": "Siqi Zhou",
-      "title": "Assistant Professor",
-      "rank": "Assistant Professor",
-      "department": "School of Computing Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Computing Science",
-      "researchKeywords": ["Robotics", "Machine learning", "Control theory", "Multi-robot coordination", "Applied mathematics"],
-      "labSummary": "Researches robotics, machine learning, control, and multi-robot coordination.",
-      "email": "siqi@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/siqizhou.html",
-      "labUrl": "https://www.siqizhou.com/",
-      "courses": ["Summer 2026 CMPT 415 Special Research Projects", "Fall 2026 CMPT 419 Special Topics in Artificial Intelligence", "Fall 2026 CMPT 983 Special Topics in Artificial Intelligence"],
-      "status": "candidate",
-      "basis": "姓名线索；官方 profile 未直接说明中文背景，建议人工确认。",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/siqizhou.html"}]
-    },
-    {
-      "id": "zhenman-fang",
-      "name": "Zhenman Fang",
-      "title": "Associate Professor",
-      "rank": "Associate Professor",
-      "department": "School of Engineering Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Engineering Science",
-      "researchKeywords": ["Computer engineering", "Computer architecture", "FPGA acceleration", "Compiler optimization", "Big data computing", "Heterogeneous systems"],
-      "labSummary": "Builds efficient computing systems for emerging workloads such as genomics, machine learning, and big data analytics.",
-      "email": "zhenman@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/zhenman-fang.html",
-      "labUrl": "https://www.sfu.ca/~zhenman",
-      "courses": [],
-      "status": "public-signal",
-      "basis": "SFU profile lists PhD and B.Eng. from Fudan University, China.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/zhenman-fang.html"}]
-    },
-    {
-      "id": "cheng-li",
-      "name": "Cheng Li",
-      "title": "Professor, School Director",
-      "rank": "Professor",
-      "department": "School of Engineering Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Engineering Science",
-      "researchKeywords": ["Wireless communication", "Communication networks", "IoT", "Underwater communications", "Sensor networks", "Vehicular networks"],
-      "labSummary": "Researches wireless and communication networks, IoT/IoUT, sensor networks, and mobile/vehicular ad hoc networks.",
-      "email": "cla545@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/cheng-li.html",
-      "labUrl": "",
-      "courses": ["Fall 2026 ENSC 151 Introduction to Software Development for Engineers"],
-      "status": "public-signal",
-      "basis": "SFU profile lists M.Eng. from Harbin Institute of Technology.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/cheng-li.html"}]
-    },
-    {
-      "id": "yingjie-li",
-      "name": "Yingjie Li",
-      "title": "Assistant Professor",
-      "rank": "Assistant Professor",
-      "department": "School of Engineering Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Engineering Science",
-      "researchKeywords": ["Computer engineering", "Physics-driven computing", "Hardware-software co-design", "Electronic design automation", "Open-source hardware"],
-      "labSummary": "Works on physics-aware computing systems, hardware-software co-design, and intelligent electronic design automation.",
-      "email": "yingjie_li@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/yingjie-li.html",
-      "labUrl": "",
-      "courses": ["Summer 2026 ENSC 254 Introduction to Computer Organization"],
-      "status": "public-signal",
-      "basis": "SFU profile lists B.S. from Huazhong University of Science and Technology.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/yingjie-li.html"}]
-    },
-    {
-      "id": "jie-liang",
-      "name": "Jie Liang",
-      "title": "Professor",
-      "rank": "Professor",
-      "department": "School of Engineering Science",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Engineering Science",
-      "researchKeywords": ["Signal processing", "Image compression", "Video compression", "Multimedia communications", "Information theory", "Machine learning"],
-      "labSummary": "Researches signal processing, multimedia communications, compression, information theory, and machine learning.",
-      "email": "jiel@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/jie-liang.html",
-      "labUrl": "https://www.sfu.ca/~jiel/",
-      "courses": [],
-      "status": "public-signal",
-      "basis": "SFU profile lists M.Eng. and B.Eng. from Xi'an Jiaotong University, China.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/jie-liang.html"}]
-    },
-    {
-      "id": "john-zheng-shen",
-      "name": "John Zheng Shen",
-      "title": "Director, Professor, Graduate Student Supervisor",
-      "rank": "Professor",
-      "department": "School of Mechatronic Systems Engineering",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Mechatronics",
-      "researchKeywords": ["Power electronics", "Power semiconductor devices", "Microgrids", "Renewable energy systems", "Transportation electrification", "Intelligent systems"],
-      "labSummary": "Researches power electronics, semiconductor devices, microgrid fault protection, renewable systems, and electrified transportation.",
-      "email": "zjshen@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/schools/mechatronic-systems-engineering/faculty/faculty-members/zjshen.html",
-      "labUrl": "",
-      "courses": ["Fall 2026 MSE 490 Special Topic in Mechatronic Systems Engineering", "Fall 2026 MSE 795 Industrial Internship"],
-      "status": "public-signal",
-      "basis": "SFU profile lists B.S. from Tsinghua University, China.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/schools/mechatronic-systems-engineering/faculty/faculty-members/zjshen.html"}]
-    },
-    {
-      "id": "gary-wang",
-      "name": "Gary Wang",
-      "title": "Professor (On Leave), Graduate Student Supervisor",
-      "rank": "Professor",
-      "department": "School of Mechatronic Systems Engineering",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Mechatronics",
-      "researchKeywords": ["Engineering design", "Intelligent optimization", "Additive manufacturing", "Smart production", "Design methodology"],
-      "labSummary": "Works on engineering design, intelligent optimization, additive manufacturing, smart production, and design theory.",
-      "email": "gary_wang@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/schools/mechatronic-systems-engineering/faculty/faculty-members/gary_wang.html",
-      "labUrl": "https://www.sfu.ca/~gwa5/index.html",
-      "courses": ["Fall 2026 MSE 426 Introduction to Engineering Design Optimization", "Fall 2026 MSE 898 MASc Thesis"],
-      "status": "public-signal",
-      "basis": "SFU profile lists MSc and BSc from Huazhong University of Science and Technology, China.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/schools/mechatronic-systems-engineering/faculty/faculty-members/gary_wang.html"}]
-    },
-    {
-      "id": "jason-jiacheng-wang",
-      "name": "Jason Jiacheng Wang",
-      "title": "Associate Professor, Graduate Student Supervisor",
-      "rank": "Associate Professor",
-      "department": "School of Mechatronic Systems Engineering",
-      "faculty": "Faculty of Applied Sciences",
-      "discipline": "Mechatronics",
-      "researchKeywords": ["Power conversion", "Alternative energy", "Future grids", "Electrified transportation", "Embedded control", "Energy systems"],
-      "labSummary": "Studies power converters, alternative energy integration, future grids, electrified transportation, and energy systems.",
-      "email": "jiacheng_wang@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/fas/schools/mechatronic-systems-engineering/faculty/faculty-members/jiacheng_wang.html",
-      "labUrl": "https://www.sfu.ca/~jwa156/",
-      "courses": ["Summer 2026 MSE 450 Real-Time and Embedded Control Systems", "Summer 2026 MSE 452 Power Conversion in Alternative Energy Systems", "Summer 2026 MSE 750 Real Time and Embedded Control"],
-      "status": "public-signal",
-      "basis": "SFU profile lists MSc and BSc from Shanghai Jiao Tong University, China.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/fas/schools/mechatronic-systems-engineering/faculty/faculty-members/jiacheng_wang.html"}]
-    },
-    {
-      "id": "x-joan-hu",
-      "name": "X. Joan Hu",
-      "title": "Professor",
-      "rank": "Professor",
-      "department": "Department of Statistics & Actuarial Science",
-      "faculty": "Faculty of Science",
-      "discipline": "Statistics",
-      "researchKeywords": ["Complex data structures", "Nonparametric analysis", "Semiparametric analysis", "Biomedical research", "Study design"],
-      "labSummary": "Researches statistical methods for complex data structures and biomedical study design and analysis.",
-      "email": "joanh@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/stat-actsci/department/profiles/joanh.html",
-      "labUrl": "https://www.sfu.ca/~joanh/",
-      "courses": ["Fall 2026 STAT 285 Intermediate Probability and Statistics", "Fall 2026 STAT 305 Introduction to Biostatistical Methods for Health Sciences", "Fall 2026 STAT 605 Biostatistical Methods"],
-      "status": "candidate",
-      "basis": "姓名线索；官方 profile 未提供教育背景，建议人工确认。",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/stat-actsci/department/profiles/joanh.html"}]
-    },
-    {
-      "id": "haolun-shi",
-      "name": "Haolun Shi",
-      "title": "Assistant Professor",
-      "rank": "Assistant Professor",
-      "department": "Department of Statistics & Actuarial Science",
-      "faculty": "Faculty of Science",
-      "discipline": "Statistics",
-      "researchKeywords": ["Bayesian data analysis", "Clinical trial design", "Statistical learning", "Ranking data", "Functional data analysis", "Sports statistics"],
-      "labSummary": "Works on Bayesian analysis, adaptive clinical trial designs, ranking data, functional data, and sports statistics.",
-      "email": "haoluns@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/stat-actsci/department/profiles/haoluns.html",
-      "labUrl": "https://haoluns.wordpress.com/",
-      "courses": [],
-      "status": "candidate",
-      "basis": "姓名线索；官方 profile 未提供教育背景，建议人工确认。",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/stat-actsci/department/profiles/haoluns.html"}]
-    },
-    {
-      "id": "boxin-tang",
-      "name": "Boxin Tang",
-      "title": "Professor",
-      "rank": "Professor",
-      "department": "Department of Statistics & Actuarial Science",
-      "faculty": "Faculty of Science",
-      "discipline": "Statistics",
-      "researchKeywords": ["Design of experiments", "Industrial statistics", "Linear models", "Applied statistics"],
-      "labSummary": "Researches design of experiments and industrial statistics.",
-      "email": "boxint@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/stat-actsci/department/profiles/boxint.html",
-      "labUrl": "https://www.sfu.ca/~boxint/",
-      "courses": ["Fall 2026 STAT 850 Linear Models and Applications"],
-      "status": "candidate",
-      "basis": "姓名线索；官方 profile 未提供教育背景，建议人工确认。",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/stat-actsci/department/profiles/boxint.html"}]
-    },
-    {
-      "id": "cary-tsai",
-      "name": "Chi-Liang (Cary) Tsai",
-      "title": "Professor",
-      "rank": "Professor",
-      "department": "Department of Statistics & Actuarial Science",
-      "faculty": "Faculty of Science",
-      "discipline": "Statistics",
-      "researchKeywords": ["Risk theory", "Mortality models", "Longevity risk", "Stochastic processes", "Insurance", "Finance"],
-      "labSummary": "Works on actuarial science, risk theory, mortality/longevity models, and stochastic processes in insurance and finance.",
-      "email": "cltsai@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/stat-actsci/department/profiles/cltsai.html",
-      "labUrl": "https://www.sfu.ca/~cltsai/",
-      "courses": ["Fall 2026 RISK 321 Fundamentals of Short-Term Insurance", "Fall 2026 RISK 412 Advanced Models and Methods for Long-Term Insurance", "Fall 2026 RISK 802 Advanced Models and Methods for Long-Term Insurance"],
-      "status": "candidate",
-      "basis": "中文拼音姓名线索；官方 profile 未提供教育背景，建议人工确认。",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/stat-actsci/department/profiles/cltsai.html"}]
-    },
-    {
-      "id": "liangliang-wang",
-      "name": "Liangliang Wang",
-      "title": "Associate Professor",
-      "rank": "Associate Professor",
-      "department": "Department of Statistics & Actuarial Science",
-      "faculty": "Faculty of Science",
-      "discipline": "Statistics",
-      "researchKeywords": ["Bayesian statistics", "Monte Carlo methods", "Functional data analysis", "Mathematical statistics"],
-      "labSummary": "Researches Bayesian statistics, Monte Carlo methods, and functional data analysis.",
-      "email": "lwa68@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/stat-actsci/department/profiles/lwa68.html",
-      "labUrl": "https://www.sfu.ca/~lwa68",
-      "courses": ["Summer 2026 STAT 203 Introduction to Statistics for the Social Sciences", "Summer 2026 STAT 270 Introduction to Probability and Statistics", "Fall 2026 STAT 330 Introduction to Mathematical Statistics"],
-      "status": "candidate",
-      "basis": "姓名线索；官方 profile 未提供教育背景，建议人工确认。",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/stat-actsci/department/profiles/lwa68.html"}]
-    },
-    {
-      "id": "lin-zhang",
-      "name": "Lin Zhang",
-      "title": "Assistant Professor",
-      "rank": "Assistant Professor",
-      "department": "Department of Statistics & Actuarial Science",
-      "faculty": "Faculty of Science",
-      "discipline": "Statistics",
-      "researchKeywords": ["Applied statistics", "Modern statistical methods", "Statistics"],
-      "labSummary": "Teaches and researches modern methods in applied statistics; more profile detail should be confirmed manually.",
-      "email": "lza177@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/stat-actsci/department/profiles/zhang-lin.html",
-      "labUrl": "",
-      "courses": ["Fall 2026 STAT 852 Modern Methods in Applied Statistics"],
-      "status": "candidate",
-      "basis": "姓名线索；官方 profile 公开信息较少，建议人工确认。",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/stat-actsci/department/profiles/zhang-lin.html"}]
-    },
-    {
-      "id": "imin-chen",
-      "name": "Imin Chen",
-      "title": "Professor",
-      "rank": "Professor",
-      "department": "Department of Mathematics",
-      "faculty": "Faculty of Science",
-      "discipline": "Mathematics",
-      "researchKeywords": ["Number theory", "Arithmetic geometry", "Modular curves", "Galois representations", "Modular forms", "Diophantine equations"],
-      "labSummary": "Works in number theory and arithmetic geometry, including modular curves, Galois representations, and Diophantine equations.",
-      "email": "ichen@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/content/sfu/math/people/faculty/ichen.html",
-      "labUrl": "https://iminchen.org/",
-      "courses": ["Fall 2026 MATH 450 Introduction to Topology", "Fall 2026 MATH 750 Introduction to Topology"],
-      "status": "candidate",
-      "basis": "姓名线索；官方 profile 未直接说明中文背景，建议人工确认。",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/content/sfu/math/people/faculty/ichen.html"}]
-    },
-    {
-      "id": "justin-chan",
-      "name": "Justin Chan",
-      "title": "Lecturer",
-      "rank": "Lecturer",
-      "department": "Department of Mathematics",
-      "faculty": "Faculty of Science",
-      "discipline": "Mathematics",
-      "researchKeywords": ["Mathematics education", "Calculus", "Teaching", "Undergraduate mathematics"],
-      "labSummary": "Primarily teaches undergraduate mathematics courses such as calculus and multivariable calculus.",
-      "email": "jhc34@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/math/people/faculty/jhc34.html",
-      "labUrl": "",
-      "courses": ["Summer 2026 MATH 152 Calculus II", "Fall 2026 MATH 157 Calculus I for the Social Sciences", "Fall 2026 MATH 251 Calculus III"],
-      "status": "candidate",
-      "basis": "姓氏线索；官方 profile 未直接说明中文背景，建议人工确认。",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/math/people/faculty/jhc34.html"}]
-    },
-    {
-      "id": "weiran-sun",
-      "name": "Weiran Sun",
-      "title": "Professor",
-      "rank": "Professor",
-      "department": "Department of Mathematics",
-      "faculty": "Faculty of Science",
-      "discipline": "Mathematics",
-      "researchKeywords": ["Applied mathematics", "Scientific computation", "Numerical analysis", "Mathematics"],
-      "labSummary": "Works in applied mathematics and scientific computation; public profile links to a personal research page.",
-      "email": "weirans@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/math/people/faculty/weirans.html",
-      "labUrl": "https://weiran-sun.github.io",
-      "courses": [],
-      "status": "candidate",
-      "basis": "姓名线索；官方 profile 未直接说明中文背景，建议人工确认。",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/math/people/faculty/weirans.html"}]
-    },
-    {
-      "id": "paul-li",
-      "name": "Paul C. H. Li",
-      "title": "Professor",
-      "rank": "Professor",
-      "department": "Department of Chemistry",
-      "faculty": "Faculty of Science",
-      "discipline": "Chemistry",
-      "researchKeywords": ["Bioanalytical chemistry", "Single-cell assays", "Nanomaterial DNA assays", "Microfluidics", "Chemical analysis"],
-      "labSummary": "Uses analytical techniques and microfluidic nanotechnology for single-cell assays, DNA assays, and chemical/biochemical analysis.",
-      "email": "paulli@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/chemistry/department/faculty-staff/profiles/research-faculty/paulli.html",
-      "labUrl": "https://paulli1.wixsite.com/ligroup",
-      "courses": ["Summer 2026 CHEM 126 General Chemistry Laboratory II", "Fall 2026 CHEM 419 Special Topics in Analytical Chemistry", "Fall 2026 CHEM 819 Special Topics in Analytical Chemistry"],
-      "status": "public-signal",
-      "basis": "SFU profile lists B.Sc. from University of Hong Kong and a Li Group research site.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/chemistry/department/faculty-staff/profiles/research-faculty/paulli.html"}]
-    },
-    {
-      "id": "bingyun-sun",
-      "name": "Bingyun Sun",
-      "title": "Associate Professor",
-      "rank": "Associate Professor",
-      "department": "Department of Chemistry",
-      "faculty": "Faculty of Science",
-      "discipline": "Chemistry",
-      "researchKeywords": ["Proteomics", "Bioanalytical chemistry", "Instrumental analysis", "Analytical chemistry"],
-      "labSummary": "Researches proteomics and bioanalytical chemistry, with teaching in instrumental and analytical chemistry.",
-      "email": "bingyuns@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/chemistry/department/faculty-staff/profiles/research-faculty/bingyuns.html",
-      "labUrl": "",
-      "courses": ["Summer 2026 CHEM 482 Directed Study in Advanced Topics of Chemistry", "Fall 2026 CHEM 316 Introductory Instrumental Analysis", "Fall 2026 CHEM 819 Special Topics in Analytical Chemistry"],
-      "status": "candidate",
-      "basis": "姓名线索；官方 profile 未直接说明中文背景，建议人工确认。",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/chemistry/department/faculty-staff/profiles/research-faculty/bingyuns.html"}]
-    },
-    {
-      "id": "zuoguang-ye",
-      "name": "Zuo-guang Ye",
-      "title": "Distinguished Professor, Joint Affiliations with 4D Labs",
-      "rank": "Distinguished Professor",
-      "department": "Department of Chemistry",
-      "faculty": "Faculty of Science",
-      "discipline": "Chemistry",
-      "researchKeywords": ["Solid state materials", "Materials chemistry", "4D Labs", "Ferroelectrics", "Functional materials"],
-      "labSummary": "Works on solid-state and functional materials, with links to materials chemistry and 4D Labs.",
-      "email": "zye@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/chemistry/department/faculty-staff/profiles/research-faculty/zye.html",
-      "labUrl": "",
-      "courses": ["Summer 2026 CHEM 481 Undergraduate Research", "Fall 2026 CHEM 340 Materials Chemistry"],
-      "status": "candidate",
-      "basis": "Public profile uses a Chinese pinyin-style name; official profile should be manually confirmed.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/chemistry/department/faculty-staff/profiles/research-faculty/zye.html"}]
-    },
-    {
-      "id": "hogan-yu",
-      "name": "Hua-Zhong \"Hogan\" Yu",
-      "title": "Professor, Joint Affiliations with 4D Labs and Department of Molecular Biology and Biochemistry",
-      "rank": "Professor",
-      "department": "Department of Chemistry",
-      "faculty": "Faculty of Science",
-      "discipline": "Chemistry",
-      "researchKeywords": ["Analytical chemistry", "Materials chemistry", "Molecular biology", "Biochemistry", "4D Labs"],
-      "labSummary": "Works in analytical and materials chemistry, with joint links to 4D Labs and molecular biology/biochemistry.",
-      "email": "hhyu@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/chemistry/department/faculty-staff/profiles/research-faculty/hhyu.html",
-      "labUrl": "",
-      "courses": ["Summer 2026 CHEM 122 General Chemistry II", "Fall 2026 CHEM 210 Introduction to Analytical Chemistry", "Fall 2026 CHEM 803 Lectures in Chemistry Research"],
-      "status": "public-signal",
-      "basis": "Public profile includes the pinyin-style name Hua-Zhong.",
-      "sources": [{"label": "SFU profile", "url": "https://www.sfu.ca/chemistry/department/faculty-staff/profiles/research-faculty/hhyu.html"}]
-    },
     {
       "id": "jing-li",
       "name": "Jing Li",
@@ -666,7 +20,14 @@
       "department": "SFU Beedie School of Business",
       "faculty": "Beedie School of Business",
       "discipline": "Business",
-      "researchKeywords": ["International business", "Global investment strategy", "Geopolitics", "Emerging market multinationals", "International joint ventures", "Innovation"],
+      "researchKeywords": [
+        "International business",
+        "Global investment strategy",
+        "Geopolitics",
+        "Emerging market multinationals",
+        "International joint ventures",
+        "Innovation"
+      ],
       "labSummary": "Studies global investment strategy, political risk, geopolitics, emerging-market firms, and international joint ventures.",
       "email": "jingli@sfu.ca",
       "sfuUrl": "https://www.sfu.ca/beedie/contact-us/faculty-staff-directory/profile.html?name=JingLi",
@@ -674,25 +35,13 @@
       "courses": [],
       "status": "public-signal",
       "basis": "SFU Beedie profile lists B.A. Economics from Peking University, Beijing, China.",
-      "sources": [{"label": "SFU Beedie profile", "url": "https://www.sfu.ca/beedie/contact-us/faculty-staff-directory/profile.html?name=JingLi"}]
-    },
-    {
-      "id": "peng-zhang-business",
-      "name": "Peng Zhang",
-      "title": "Associate Professor, Strategy",
-      "rank": "Associate Professor",
-      "department": "SFU Beedie School of Business",
-      "faculty": "Beedie School of Business",
-      "discipline": "Business",
-      "researchKeywords": ["Strategy", "Institutions", "Emerging economies", "Geopolitical risk", "Sanctions", "Regional development"],
-      "labSummary": "Researches how institutions and institutional disruptions affect firms, public policy, and regional development.",
-      "email": "peng_zhang_7@sfu.ca",
-      "sfuUrl": "https://www.sfu.ca/beedie/contact-us/faculty-staff-directory/profile.html?name=PengZhang",
-      "labUrl": "https://www.pengzhangsite.com/",
-      "courses": [],
-      "status": "public-signal",
-      "basis": "SFU Beedie profile lists B.S. and B.A. from Peking University.",
-      "sources": [{"label": "SFU Beedie profile", "url": "https://www.sfu.ca/beedie/contact-us/faculty-staff-directory/profile.html?name=PengZhang"}]
+      "sources": [
+        {
+          "label": "SFU Beedie profile",
+          "url": "https://www.sfu.ca/beedie/contact-us/faculty-staff-directory/profile.html?name=JingLi"
+        }
+      ],
+      "lastChecked": "2026-07-06"
     },
     {
       "id": "natalie-bin-zhao",
@@ -702,7 +51,14 @@
       "department": "SFU Beedie School of Business",
       "faculty": "Beedie School of Business",
       "discipline": "Business",
-      "researchKeywords": ["Organizational behaviour", "Error reporting", "Learning from errors", "Compensation", "Motivation", "Human resources"],
+      "researchKeywords": [
+        "Organizational behaviour",
+        "Error reporting",
+        "Learning from errors",
+        "Compensation",
+        "Motivation",
+        "Human resources"
+      ],
       "labSummary": "Studies error reporting, learning from errors, employee compensation and motivation, and human resource management.",
       "email": "natalie_zhao@sfu.ca",
       "sfuUrl": "https://www.sfu.ca/beedie/contact-us/faculty-staff-directory/profile.html?name=NatalieBinZhao",
@@ -710,7 +66,1908 @@
       "courses": [],
       "status": "public-signal",
       "basis": "SFU Beedie profile lists MSc from Shandong University of Science & Technology, P.R. China, and industry work in China.",
-      "sources": [{"label": "SFU Beedie profile", "url": "https://www.sfu.ca/beedie/contact-us/faculty-staff-directory/profile.html?name=NatalieBinZhao"}]
+      "sources": [
+        {
+          "label": "SFU Beedie profile",
+          "url": "https://www.sfu.ca/beedie/contact-us/faculty-staff-directory/profile.html?name=NatalieBinZhao"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "peng-zhang-business",
+      "name": "Peng Zhang",
+      "title": "Associate Professor, Strategy",
+      "rank": "Associate Professor",
+      "department": "SFU Beedie School of Business",
+      "faculty": "Beedie School of Business",
+      "discipline": "Business",
+      "researchKeywords": [
+        "Strategy",
+        "Institutions",
+        "Emerging economies",
+        "Geopolitical risk",
+        "Sanctions",
+        "Regional development"
+      ],
+      "labSummary": "Researches how institutions and institutional disruptions affect firms, public policy, and regional development.",
+      "email": "peng_zhang_7@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/beedie/contact-us/faculty-staff-directory/profile.html?name=PengZhang",
+      "labUrl": "https://www.pengzhangsite.com/",
+      "courses": [],
+      "status": "public-signal",
+      "basis": "SFU Beedie profile lists B.S. and B.A. from Peking University.",
+      "sources": [
+        {
+          "label": "SFU Beedie profile",
+          "url": "https://www.sfu.ca/beedie/contact-us/faculty-staff-directory/profile.html?name=PengZhang"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "hang-ma",
+      "name": "Hang Ma",
+      "title": "Assistant Professor",
+      "rank": "Assistant Professor",
+      "department": "School of Computing Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Computing Science",
+      "researchKeywords": [
+        "Artificial intelligence",
+        "Robotics",
+        "Multi-agent systems",
+        "Machine learning",
+        "Intelligent systems"
+      ],
+      "labSummary": "Works on AI and robotics, especially multi-agent and multi-robot systems.",
+      "email": "hangma@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/hangma.html",
+      "labUrl": "https://www.cs.sfu.ca/~hangma/",
+      "courses": [
+        "Fall 2026 CMPT 310 Introduction to Artificial Intelligence"
+      ],
+      "status": "public-signal",
+      "basis": "SFU profile lists B.Eng. from Zhejiang University, China.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/hangma.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "jiangchuan-liu",
+      "name": "Jiangchuan (JC) Liu",
+      "title": "Professor | Canadian Academy of Engineering / IEEE / NSERC E.W.R. Steacie Memorial Fellow / RSC Fellow",
+      "rank": "Professor",
+      "department": "School of Computing Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Computing Science",
+      "researchKeywords": [
+        "Internet architecture",
+        "Networking",
+        "Multimedia systems",
+        "Cloud computing",
+        "Big data networking",
+        "Wireless mobile networking"
+      ],
+      "labSummary": "Researches large-scale networked systems, multimedia content distribution, mobile networking, cloud, and social systems.",
+      "email": "jcliu@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/jcl-iu.html",
+      "labUrl": "https://www.cs.sfu.ca/~jcliu/",
+      "courses": [
+        "Fall 2026 CMPT 365 Multimedia Systems",
+        "Fall 2026 CMPT 820 Multimedia Systems"
+      ],
+      "status": "public-signal",
+      "basis": "SFU profile lists B.Eng. from Tsinghua University, Beijing, China, and PhD from HKUST.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/jcl-iu.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "jianliang-wu",
+      "name": "Jianliang Wu",
+      "title": "Assistant Professor",
+      "rank": "Assistant Professor",
+      "department": "School of Computing Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Computing Science",
+      "researchKeywords": [
+        "Systems security",
+        "Privacy",
+        "Formal analysis",
+        "Machine learning security",
+        "Network security"
+      ],
+      "labSummary": "Works at the intersection of systems security, formal analysis, and machine-learning security and privacy.",
+      "email": "wujl@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/wujl.html",
+      "labUrl": "https://allenjlw.github.io/",
+      "courses": [
+        "Summer 2026 CMPT 201 Systems Programming",
+        "Fall 2026 CMPT 403 System Security and Privacy"
+      ],
+      "status": "public-signal",
+      "basis": "SFU profile lists MSc and BSc from Shandong University.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/wujl.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "kangkang-yin",
+      "name": "KangKang Yin",
+      "title": "Associate Professor",
+      "rank": "Associate Professor",
+      "department": "School of Computing Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Computing Science",
+      "researchKeywords": [
+        "Computer animation",
+        "Computer graphics",
+        "Humanoid robotics",
+        "Machine learning",
+        "Multimedia analysis"
+      ],
+      "labSummary": "Combines graphics, animation, robotics, and machine learning for movement and multimedia analysis.",
+      "email": "kkyin@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/kkyin.html",
+      "labUrl": "https://www.cs.sfu.ca/~kkyin/",
+      "courses": [
+        "Fall 2026 CMPT 466 Animation"
+      ],
+      "status": "public-signal",
+      "basis": "SFU profile lists MSc and BSc from Zhejiang University, China.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/kkyin.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "ke-li",
+      "name": "Ke Li",
+      "title": "Assistant Professor | Visual Computing Research Chair | Canada CIFAR AI Chair",
+      "rank": "Assistant Professor",
+      "department": "School of Computing Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Computing Science",
+      "researchKeywords": [
+        "Machine learning",
+        "Deep learning",
+        "Generative models",
+        "Meta-learning",
+        "Reinforcement learning",
+        "Computer vision"
+      ],
+      "labSummary": "Studies machine learning and visual computing, including generative models, deep learning, and computer vision.",
+      "email": "keli@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/keli.html",
+      "labUrl": "https://www.sfu.ca/~keli/",
+      "courses": [
+        "Fall 2026 CMPT 495 Software Systems Capstone Project II",
+        "Fall 2026 CMPT 983 Special Topics in Artificial Intelligence"
+      ],
+      "status": "candidate",
+      "basis": "姓名与公开主页线索；官方 profile 未直接说明中文背景，建议人工确认。",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/keli.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "ke-wang",
+      "name": "Ke Wang",
+      "title": "Professor",
+      "rank": "Professor",
+      "department": "School of Computing Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Computing Science",
+      "researchKeywords": [
+        "Data mining",
+        "Massive datasets",
+        "Biological data",
+        "Graph data",
+        "Network data",
+        "Data privacy"
+      ],
+      "labSummary": "Works on data mining, privacy, information retrieval, and graph/network data analysis.",
+      "email": "wangk@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/wangk.html",
+      "labUrl": "https://www.cs.sfu.ca/~wangk/",
+      "courses": [
+        "Fall 2026 CMPT 419 Special Topics in Artificial Intelligence",
+        "Fall 2026 CMPT 983 Special Topics in Artificial Intelligence"
+      ],
+      "status": "candidate",
+      "basis": "姓名线索；官方 profile 未直接说明中文背景，建议人工确认。",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/wangk.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "linyi-li",
+      "name": "Linyi Li",
+      "title": "Assistant Professor",
+      "rank": "Assistant Professor",
+      "department": "School of Computing Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Computing Science",
+      "researchKeywords": [
+        "Deep learning",
+        "Trustworthy machine learning",
+        "Computer security",
+        "Large language models",
+        "Software engineering"
+      ],
+      "labSummary": "Focuses on trustworthy AI, large language models, computer security, and software engineering.",
+      "email": "linyi_li@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/linyi-li.html",
+      "labUrl": "https://linyil.com/",
+      "courses": [
+        "Summer 2026 CMPT 419 Special Topics in Artificial Intelligence",
+        "Summer 2026 CMPT 983 Special Topics in Artificial Intelligence"
+      ],
+      "status": "public-signal",
+      "basis": "SFU profile lists B.Eng. from Tsinghua University, Beijing, China.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/linyi-li.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "mo-chen",
+      "name": "Mo Chen",
+      "title": "Associate Professor | Canada CIFAR AI Chair",
+      "rank": "Associate Professor",
+      "department": "School of Computing Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Computing Science",
+      "researchKeywords": [
+        "Robotics",
+        "Multi-robot systems",
+        "Control theory",
+        "Motion planning",
+        "Safety-critical systems",
+        "Optimization"
+      ],
+      "labSummary": "Works on safe autonomous systems, multi-robot planning, control, and computational methods for robotics.",
+      "email": "mochen@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/mo-chen.html",
+      "labUrl": "https://sfumars.com/",
+      "courses": [
+        "Summer 2026 CMPT 415 Special Research Projects",
+        "Fall 2026 CMPT 410 Machine Learning",
+        "Fall 2026 CMPT 726 Machine Learning"
+      ],
+      "status": "candidate",
+      "basis": "姓名与公开主页线索；官方 profile 未直接说明中文背景，建议人工确认。",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/mo-chen.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "richard-hao-zhang",
+      "name": "Richard (Hao) Zhang",
+      "title": "Distinguished Professor | IEEE Fellow | SIGGRAPH Academy Member",
+      "rank": "Distinguished Professor",
+      "department": "School of Computing Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Computing Science",
+      "researchKeywords": [
+        "Geometry processing",
+        "Computer graphics",
+        "Shape modelling",
+        "Shape analysis",
+        "Computer animation"
+      ],
+      "labSummary": "Leads research in computer graphics, geometry processing, shape modelling, and shape analysis.",
+      "email": "haoz@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/haoz.html",
+      "labUrl": "https://www.cs.sfu.ca/~haoz/",
+      "courses": [
+        "Fall 2026 CMPT 464 Geometric Modelling in Computer Graphics",
+        "Fall 2026 CMPT 764 Geometric Modelling in Computer Graphics"
+      ],
+      "status": "candidate",
+      "basis": "Public profile includes the name Hao; official profile does not directly state background.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/haoz.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "siqi-zhou",
+      "name": "Siqi Zhou",
+      "title": "Assistant Professor",
+      "rank": "Assistant Professor",
+      "department": "School of Computing Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Computing Science",
+      "researchKeywords": [
+        "Robotics",
+        "Machine learning",
+        "Control theory",
+        "Multi-robot coordination",
+        "Applied mathematics"
+      ],
+      "labSummary": "Researches robotics, machine learning, control, and multi-robot coordination.",
+      "email": "siqi@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/siqizhou.html",
+      "labUrl": "https://www.siqizhou.com/",
+      "courses": [
+        "Summer 2026 CMPT 415 Special Research Projects",
+        "Fall 2026 CMPT 419 Special Topics in Artificial Intelligence",
+        "Fall 2026 CMPT 983 Special Topics in Artificial Intelligence"
+      ],
+      "status": "candidate",
+      "basis": "姓名线索；官方 profile 未直接说明中文背景，建议人工确认。",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/siqizhou.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "tao-wang",
+      "name": "Tao Wang",
+      "title": "Assistant Professor",
+      "rank": "Assistant Professor",
+      "department": "School of Computing Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Computing Science",
+      "researchKeywords": [
+        "Computer security",
+        "Privacy",
+        "Anonymity networks",
+        "Traffic analysis",
+        "Privacy-enhancing technologies"
+      ],
+      "labSummary": "Researches computer security and privacy, including anonymity networks and traffic analysis.",
+      "email": "taowang@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/taowang.html",
+      "labUrl": "https://www.cs.sfu.ca/~taowang",
+      "courses": [
+        "Summer 2026 CMPT 403 System Security and Privacy",
+        "Summer 2026 CMPT 479 Special Topics in Computing Systems",
+        "Summer 2026 CMPT 982 Special Topics in Networks and Systems"
+      ],
+      "status": "candidate",
+      "basis": "姓名线索；官方 profile 未直接说明中文背景，建议人工确认。",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/taowang.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "tianzheng-wang",
+      "name": "Tianzheng Wang",
+      "title": "Associate Professor | Dual Degree and Partnerships Programs Director",
+      "rank": "Associate Professor",
+      "department": "School of Computing Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Computing Science",
+      "researchKeywords": [
+        "Database systems",
+        "Transaction processing",
+        "Synchronization",
+        "Parallel computing",
+        "Distributed computing",
+        "Embedded systems"
+      ],
+      "labSummary": "Builds database and systems infrastructure for transaction processing, synchronization, and parallel/distributed computing.",
+      "email": "tzwang@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/tzwang.html",
+      "labUrl": "https://www.cs.sfu.ca/~tzwang/",
+      "courses": [
+        "Summer 2026 CMPT 496 Directed Studies",
+        "Fall 2026 CMPT 454 Database Systems II",
+        "Fall 2026 CMPT 984 Special Topics in Databases, Data Mining, Computational Biology"
+      ],
+      "status": "candidate",
+      "basis": "姓名线索；官方 profile 未直接说明中文背景，建议人工确认。",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/tzwang.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "xingdong-yang",
+      "name": "Xingdong Yang",
+      "title": "Associate Professor | Visual Computing Research Chair",
+      "rank": "Associate Professor",
+      "department": "School of Computing Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Computing Science",
+      "researchKeywords": [
+        "Human-computer interaction",
+        "Mobile computing",
+        "Visual computing",
+        "Interactive systems"
+      ],
+      "labSummary": "Researches human-computer interaction and interactive systems, especially mobile and visual computing.",
+      "email": "xingdong_yang@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xingdong_yang.html",
+      "labUrl": "https://www.sfu.ca/~xingdong/",
+      "courses": [
+        "Fall 2026 CMPT 263 Introduction to Human-Centered Computing",
+        "Fall 2026 CMPT 985 Special Topics in Graphics, HCI, Visualization, Vision, Multimedia"
+      ],
+      "status": "candidate",
+      "basis": "姓名线索；官方 profile 未直接说明中文背景，建议人工确认。",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xingdong_yang.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "xuebin-jason-peng",
+      "name": "Xue Bin Jason Peng",
+      "title": "Assistant Professor | Visual Computing Research Chair | Canada CIFAR AI Chair",
+      "rank": "Assistant Professor",
+      "department": "School of Computing Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Computing Science",
+      "researchKeywords": [
+        "Reinforcement learning",
+        "Computer animation",
+        "Robotic locomotion",
+        "Motion control",
+        "Computer graphics"
+      ],
+      "labSummary": "Develops reinforcement learning and motion-control methods for animated and robotic characters.",
+      "email": "xbpeng@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html",
+      "labUrl": "https://xbpeng.github.io/",
+      "courses": [
+        "Summer 2026 CMPT 894 Directed Reading",
+        "Fall 2026 CMPT 361 Introduction to Visual Computing"
+      ],
+      "status": "candidate",
+      "basis": "Public profile includes a Chinese pinyin-style name; official profile does not directly state background.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "yuepeng-wang",
+      "name": "Yuepeng Wang",
+      "title": "Assistant Professor",
+      "rank": "Assistant Professor",
+      "department": "School of Computing Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Computing Science",
+      "researchKeywords": [
+        "Program synthesis",
+        "Program verification",
+        "Programming languages",
+        "Formal methods",
+        "Compilers"
+      ],
+      "labSummary": "Studies programming languages and formal methods for synthesis, verification, and compiler-related systems.",
+      "email": "yuepeng@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/yuepeng.html",
+      "labUrl": "https://www.cs.sfu.ca/~yuepeng/",
+      "courses": [],
+      "status": "public-signal",
+      "basis": "SFU profile lists B.E. from University of Science and Technology of China.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/yuepeng.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "zhengjie-miao",
+      "name": "Zhengjie Miao",
+      "title": "Assistant Professor",
+      "rank": "Assistant Professor",
+      "department": "School of Computing Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Computing Science",
+      "researchKeywords": [
+        "Database systems",
+        "Data management",
+        "Data curation",
+        "Data integration",
+        "Data provenance"
+      ],
+      "labSummary": "Studies database systems and data management, including curation, integration, and provenance.",
+      "email": "zhengjie_miao@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/zhengjie_miao.html",
+      "labUrl": "https://www.miaozhengjie.com/",
+      "courses": [],
+      "status": "public-signal",
+      "basis": "SFU profile lists B.S. from Peking University, China.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/zhengjie_miao.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "cheng-li",
+      "name": "Cheng Li",
+      "title": "Professor, School Director",
+      "rank": "Professor",
+      "department": "School of Engineering Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Engineering Science",
+      "researchKeywords": [
+        "Wireless communication",
+        "Communication networks",
+        "IoT",
+        "Underwater communications",
+        "Sensor networks",
+        "Vehicular networks"
+      ],
+      "labSummary": "Researches wireless and communication networks, IoT/IoUT, sensor networks, and mobile/vehicular ad hoc networks.",
+      "email": "cla545@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/cheng-li.html",
+      "labUrl": "",
+      "courses": [
+        "Fall 2026 ENSC 151 Introduction to Software Development for Engineers"
+      ],
+      "status": "public-signal",
+      "basis": "SFU profile lists M.Eng. from Harbin Institute of Technology.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/cheng-li.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "jie-liang",
+      "name": "Jie Liang",
+      "title": "Professor",
+      "rank": "Professor",
+      "department": "School of Engineering Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Engineering Science",
+      "researchKeywords": [
+        "Signal processing",
+        "Image compression",
+        "Video compression",
+        "Multimedia communications",
+        "Information theory",
+        "Machine learning"
+      ],
+      "labSummary": "Researches signal processing, multimedia communications, compression, information theory, and machine learning.",
+      "email": "jiel@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/jie-liang.html",
+      "labUrl": "https://www.sfu.ca/~jiel/",
+      "courses": [],
+      "status": "public-signal",
+      "basis": "SFU profile lists M.Eng. and B.Eng. from Xi'an Jiaotong University, China.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/jie-liang.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "yingjie-li",
+      "name": "Yingjie Li",
+      "title": "Assistant Professor",
+      "rank": "Assistant Professor",
+      "department": "School of Engineering Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Engineering Science",
+      "researchKeywords": [
+        "Computer engineering",
+        "Physics-driven computing",
+        "Hardware-software co-design",
+        "Electronic design automation",
+        "Open-source hardware"
+      ],
+      "labSummary": "Works on physics-aware computing systems, hardware-software co-design, and intelligent electronic design automation.",
+      "email": "yingjie_li@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/yingjie-li.html",
+      "labUrl": "",
+      "courses": [
+        "Summer 2026 ENSC 254 Introduction to Computer Organization"
+      ],
+      "status": "public-signal",
+      "basis": "SFU profile lists B.S. from Huazhong University of Science and Technology.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/yingjie-li.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "zhenman-fang",
+      "name": "Zhenman Fang",
+      "title": "Associate Professor",
+      "rank": "Associate Professor",
+      "department": "School of Engineering Science",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Engineering Science",
+      "researchKeywords": [
+        "Computer engineering",
+        "Computer architecture",
+        "FPGA acceleration",
+        "Compiler optimization",
+        "Big data computing",
+        "Heterogeneous systems"
+      ],
+      "labSummary": "Builds efficient computing systems for emerging workloads such as genomics, machine learning, and big data analytics.",
+      "email": "zhenman@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/zhenman-fang.html",
+      "labUrl": "https://www.sfu.ca/~zhenman",
+      "courses": [],
+      "status": "public-signal",
+      "basis": "SFU profile lists PhD and B.Eng. from Fudan University, China.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/zhenman-fang.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "gary-wang",
+      "name": "Gary Wang",
+      "title": "Professor (On Leave), Graduate Student Supervisor",
+      "rank": "Professor",
+      "department": "School of Mechatronic Systems Engineering",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Mechatronics",
+      "researchKeywords": [
+        "Engineering design",
+        "Intelligent optimization",
+        "Additive manufacturing",
+        "Smart production",
+        "Design methodology"
+      ],
+      "labSummary": "Works on engineering design, intelligent optimization, additive manufacturing, smart production, and design theory.",
+      "email": "gary_wang@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/schools/mechatronic-systems-engineering/faculty/faculty-members/gary_wang.html",
+      "labUrl": "https://www.sfu.ca/~gwa5/index.html",
+      "courses": [
+        "Fall 2026 MSE 426 Introduction to Engineering Design Optimization",
+        "Fall 2026 MSE 898 MASc Thesis"
+      ],
+      "status": "public-signal",
+      "basis": "SFU profile lists MSc and BSc from Huazhong University of Science and Technology, China.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/schools/mechatronic-systems-engineering/faculty/faculty-members/gary_wang.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "jason-jiacheng-wang",
+      "name": "Jason Jiacheng Wang",
+      "title": "Associate Professor, Graduate Student Supervisor",
+      "rank": "Associate Professor",
+      "department": "School of Mechatronic Systems Engineering",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Mechatronics",
+      "researchKeywords": [
+        "Power conversion",
+        "Alternative energy",
+        "Future grids",
+        "Electrified transportation",
+        "Embedded control",
+        "Energy systems"
+      ],
+      "labSummary": "Studies power converters, alternative energy integration, future grids, electrified transportation, and energy systems.",
+      "email": "jiacheng_wang@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/schools/mechatronic-systems-engineering/faculty/faculty-members/jiacheng_wang.html",
+      "labUrl": "https://www.sfu.ca/~jwa156/",
+      "courses": [
+        "Summer 2026 MSE 450 Real-Time and Embedded Control Systems",
+        "Summer 2026 MSE 452 Power Conversion in Alternative Energy Systems",
+        "Summer 2026 MSE 750 Real Time and Embedded Control"
+      ],
+      "status": "public-signal",
+      "basis": "SFU profile lists MSc and BSc from Shanghai Jiao Tong University, China.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/schools/mechatronic-systems-engineering/faculty/faculty-members/jiacheng_wang.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "john-zheng-shen",
+      "name": "John Zheng Shen",
+      "title": "Director, Professor, Graduate Student Supervisor",
+      "rank": "Professor",
+      "department": "School of Mechatronic Systems Engineering",
+      "faculty": "Faculty of Applied Sciences",
+      "discipline": "Mechatronics",
+      "researchKeywords": [
+        "Power electronics",
+        "Power semiconductor devices",
+        "Microgrids",
+        "Renewable energy systems",
+        "Transportation electrification",
+        "Intelligent systems"
+      ],
+      "labSummary": "Researches power electronics, semiconductor devices, microgrid fault protection, renewable systems, and electrified transportation.",
+      "email": "zjshen@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fas/schools/mechatronic-systems-engineering/faculty/faculty-members/zjshen.html",
+      "labUrl": "",
+      "courses": [
+        "Fall 2026 MSE 490 Special Topic in Mechatronic Systems Engineering",
+        "Fall 2026 MSE 795 Industrial Internship"
+      ],
+      "status": "public-signal",
+      "basis": "SFU profile lists B.S. from Tsinghua University, China.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fas/schools/mechatronic-systems-engineering/faculty/faculty-members/zjshen.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "henny-yeung",
+      "name": "Henny Yeung",
+      "title": "Associate Professor",
+      "rank": "Associate Professor",
+      "department": "Department of Linguistics",
+      "faculty": "Faculty of Arts and Social Sciences",
+      "discipline": "Linguistics",
+      "researchKeywords": [
+        "Language acquisition",
+        "Psycholinguistics",
+        "Cognitive science",
+        "Speech perception",
+        "Developmental psychology"
+      ],
+      "labSummary": "Researches how language learning affects perception, speech-motor abilities, and cognition in infants, children, and adult second-language learners.",
+      "email": "henny_yeung@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/linguistics/about/people/faculty/yeung.html",
+      "personalUrl": "",
+      "labUrl": "",
+      "courses": [],
+      "status": "candidate",
+      "basis": "Official SFU profile lists Henny Yeung and language-acquisition research; no explicit Chinese/Huayu identity/background statement was found in this pass.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/linguistics/about/people/faculty/yeung.html"
+        },
+        {
+          "label": "Department faculty directory",
+          "url": "https://www.sfu.ca/linguistics/about/people/faculty.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "yue-wang",
+      "name": "Yue Wang",
+      "title": "Professor",
+      "rank": "Professor",
+      "department": "Department of Linguistics",
+      "faculty": "Faculty of Arts and Social Sciences",
+      "discipline": "Linguistics",
+      "researchKeywords": [
+        "Phonetics",
+        "Neurolinguistics",
+        "Psycholinguistics",
+        "Second language acquisition",
+        "Speech perception"
+      ],
+      "labSummary": "Studies phonetics, neurolinguistics, psycholinguistics, second-language speech learning, and cognitive science.",
+      "email": "yue_wang@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/linguistics/about/people/faculty/wang.html",
+      "personalUrl": "http://www.sfu.ca/people/yuew.html",
+      "labUrl": "",
+      "courses": [],
+      "status": "candidate",
+      "basis": "Official SFU profile lists Yue Wang and language-acquisition research; this pass did not find a direct public identity/background statement, so it remains a candidate.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/linguistics/about/people/faculty/wang.html"
+        },
+        {
+          "label": "Department faculty directory",
+          "url": "https://www.sfu.ca/linguistics/about/people/faculty.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "sally-xie",
+      "name": "Sally Xie",
+      "title": "Assistant Professor",
+      "rank": "Assistant Professor",
+      "department": "Department of Psychology",
+      "faculty": "Faculty of Arts and Social Sciences",
+      "discipline": "Psychology",
+      "researchKeywords": [
+        "Social cognition",
+        "Person perception",
+        "Cognitive flexibility",
+        "Narrative identity",
+        "Cultural evolution",
+        "Quantitative methods"
+      ],
+      "labSummary": "Studies social cognition, person perception, identity, cultural evolution, and quantitative methods.",
+      "email": "sally_xie@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/psychology/about/people/current-faculty/xie-sally.html",
+      "personalUrl": "https://socosci.com/",
+      "labUrl": "https://socosci.com/",
+      "courses": [],
+      "status": "candidate",
+      "basis": "Official SFU profile lists Sally Xie and research areas; no explicit Chinese/Huayu background statement was found in this pass.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/psychology/about/people/current-faculty/xie-sally.html"
+        },
+        {
+          "label": "Department faculty directory",
+          "url": "https://www.sfu.ca/psychology/about/people/current-faculty.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "jie-yang",
+      "name": "Jie Yang",
+      "title": "Professor of Anthropology",
+      "rank": "Professor",
+      "department": "Department of Sociology and Anthropology",
+      "faculty": "Faculty of Arts and Social Sciences",
+      "discipline": "Anthropology",
+      "researchKeywords": [
+        "Linguistic anthropology",
+        "China studies",
+        "Media",
+        "Ideology and power",
+        "Neoliberalism",
+        "Gender"
+      ],
+      "labSummary": "Researches linguistic anthropology and China studies, including media, ideology, postsocialism, neoliberalism, and gendered labour in contemporary China.",
+      "email": "jie_yang@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/sociology-anthropology/people/faculty/jie-yang.html",
+      "personalUrl": "",
+      "labUrl": "",
+      "courses": [],
+      "status": "public-signal",
+      "basis": "SFU profile lists MA from Beijing Language & Cultural University, BA from Shandong University, and research at the intersection of linguistic anthropology and China studies.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/sociology-anthropology/people/faculty/jie-yang.html"
+        },
+        {
+          "label": "Department faculty directory",
+          "url": "https://www.sfu.ca/sociology-anthropology/people/faculty.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "erique-zhang",
+      "name": "Erique Zhang",
+      "title": "Assistant Professor",
+      "rank": "Assistant Professor",
+      "department": "School of Communication",
+      "faculty": "Faculty of Communication, Art and Technology",
+      "discipline": "Communication",
+      "researchKeywords": [
+        "Communication",
+        "Media studies",
+        "Digital culture",
+        "Critical studies"
+      ],
+      "labSummary": "Works in communication and media studies; official profile is sparse, so this entry is included as a public-name candidate for manual review.",
+      "email": "erique_zhang@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/communication/people/faculty/erique-zhang/",
+      "personalUrl": "",
+      "labUrl": "",
+      "courses": [],
+      "status": "candidate",
+      "basis": "Official SFU profile and faculty directory list the name and email, but the public page did not show an explicit Chinese/Huayu background signal in this pass.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/communication/people/faculty/erique-zhang/"
+        },
+        {
+          "label": "School faculty directory",
+          "url": "https://www.sfu.ca/communication/people/faculty.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "siyuan-yin",
+      "name": "Siyuan Yin",
+      "title": "Assistant Professor",
+      "rank": "Assistant Professor",
+      "department": "School of Communication",
+      "faculty": "Faculty of Communication, Art and Technology",
+      "discipline": "Communication",
+      "researchKeywords": [
+        "Labour activism",
+        "Political economy",
+        "China studies",
+        "Media and communication",
+        "Globalization"
+      ],
+      "labSummary": "Studies communication, labour, and political economy, including publicly listed work on migrant worker labour activism in China.",
+      "email": "siyuan_yin@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/communication/people/faculty/siyuanyin.html",
+      "personalUrl": "",
+      "labUrl": "",
+      "courses": [],
+      "status": "public-signal",
+      "basis": "SFU Communication page lists Siyuan Yin and public SFU news on the profile page references her book Chinese Workers in Capitalist Globalization about migrant worker labour activism in China.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/communication/people/faculty/siyuanyin.html"
+        },
+        {
+          "label": "School faculty directory",
+          "url": "https://www.sfu.ca/communication/people/faculty.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "dongya-yang",
+      "name": "Dongya Yang",
+      "title": "Professor",
+      "rank": "Professor",
+      "department": "Department of Archaeology",
+      "faculty": "Faculty of Environment",
+      "discipline": "Archaeology",
+      "researchKeywords": [
+        "Ancient DNA",
+        "Molecular archaeology",
+        "Physical anthropology",
+        "Bio-archaeology",
+        "Environmental archaeology"
+      ],
+      "labSummary": "Leads ancient DNA research using human, animal, and plant remains for physical anthropology and environmental bio-archaeology.",
+      "email": "donyang@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/archaeology/about/people/faculty/dyang.html",
+      "personalUrl": "https://www.sfu.ca/~donyang/",
+      "labUrl": "https://www.sfu.ca/~donyang/",
+      "courses": [],
+      "status": "public-signal",
+      "basis": "SFU profile lists BSc from Lanzhou University and MSc from the Chinese Academy of Sciences.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/archaeology/about/people/faculty/dyang.html"
+        },
+        {
+          "label": "Department faculty directory",
+          "url": "https://www.sfu.ca/archaeology/about/people/faculty.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "hui-xie",
+      "name": "Hui Xie",
+      "title": "Milan and Maureen Ilich/Merck Frosst Chair Professor in Biostatistics",
+      "rank": "Professor",
+      "department": "Faculty of Health Sciences",
+      "faculty": "Faculty of Health Sciences",
+      "discipline": "Health Sciences",
+      "researchKeywords": [
+        "Biostatistics",
+        "Clinical trials",
+        "Population studies",
+        "Public health",
+        "Cancer",
+        "Arthritis"
+      ],
+      "labSummary": "Develops statistical methods for clinical and population studies, with applications in arthritis, cancer, and clinical trial design.",
+      "email": "xiehuix@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/fhs/about/people/profiles/hui-xie.html",
+      "personalUrl": "",
+      "labUrl": "",
+      "courses": [],
+      "status": "public-signal",
+      "basis": "SFU profile lists BS in Biochemistry & Molecular Biology from Peking University.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/fhs/about/people/profiles/hui-xie.html"
+        },
+        {
+          "label": "FHS faculty directory",
+          "url": "https://www.sfu.ca/fhs/about/people/faculty.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "kevin-lam",
+      "name": "Kevin Lam",
+      "title": "Senior Lecturer",
+      "rank": "Senior Lecturer",
+      "department": "Department of Biological Sciences",
+      "faculty": "Faculty of Science",
+      "discipline": "Biological Sciences",
+      "researchKeywords": [
+        "Biology teaching",
+        "Genetics",
+        "Behavioural ecology",
+        "General biology"
+      ],
+      "labSummary": "Teaches undergraduate biology courses including genetics, behavioural ecology, and general biology.",
+      "email": "klamf@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/biology/people/faculty/klamf.html",
+      "personalUrl": "",
+      "labUrl": "",
+      "courses": [
+        "Summer 2026 BISC 202 Genetics",
+        "Summer 2026 BISC 410 Behavioural Ecology",
+        "Fall 2026 BISC 102 General Biology"
+      ],
+      "status": "candidate",
+      "basis": "Official SFU profile lists Kevin Lam and teaching role; no explicit Chinese/Huayu background statement was found in this pass.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/biology/people/faculty/klamf.html"
+        },
+        {
+          "label": "Department faculty directory",
+          "url": "https://www.sfu.ca/biology/people/faculty.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "melissa-chen",
+      "name": "Melissa Chen",
+      "title": "Assistant Professor, Thelma Finlayson Chair in Biological Control",
+      "rank": "Assistant Professor",
+      "department": "Department of Biological Sciences",
+      "faculty": "Faculty of Science",
+      "discipline": "Biological Sciences",
+      "researchKeywords": [
+        "Microbial ecology",
+        "Plant microbiome",
+        "Microbial biocontrol",
+        "Data science"
+      ],
+      "labSummary": "Studies microbial ecology, plant microbiomes, microbial biocontrol, and data science in biological systems.",
+      "email": "melissa_y_chen@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/biology/people/faculty/myc25.html",
+      "personalUrl": "",
+      "labUrl": "https://www.sfu.ca/biology/faculty/chen/",
+      "courses": [],
+      "status": "candidate",
+      "basis": "Official SFU profile lists Melissa Chen and research areas; no explicit Chinese/Huayu background statement was found in this pass.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/biology/people/faculty/myc25.html"
+        },
+        {
+          "label": "Department faculty directory",
+          "url": "https://www.sfu.ca/biology/people/faculty.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "bingyun-sun",
+      "name": "Bingyun Sun",
+      "title": "Associate Professor",
+      "rank": "Associate Professor",
+      "department": "Department of Chemistry",
+      "faculty": "Faculty of Science",
+      "discipline": "Chemistry",
+      "researchKeywords": [
+        "Proteomics",
+        "Bioanalytical chemistry",
+        "Instrumental analysis",
+        "Analytical chemistry"
+      ],
+      "labSummary": "Researches proteomics and bioanalytical chemistry, with teaching in instrumental and analytical chemistry.",
+      "email": "bingyuns@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/chemistry/department/faculty-staff/profiles/research-faculty/bingyuns.html",
+      "labUrl": "",
+      "courses": [
+        "Summer 2026 CHEM 482 Directed Study in Advanced Topics of Chemistry",
+        "Fall 2026 CHEM 316 Introductory Instrumental Analysis",
+        "Fall 2026 CHEM 819 Special Topics in Analytical Chemistry"
+      ],
+      "status": "candidate",
+      "basis": "姓名线索；官方 profile 未直接说明中文背景，建议人工确认。",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/chemistry/department/faculty-staff/profiles/research-faculty/bingyuns.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "hogan-yu",
+      "name": "Hua-Zhong \"Hogan\" Yu",
+      "title": "Professor, Joint Affiliations with 4D Labs and Department of Molecular Biology and Biochemistry",
+      "rank": "Professor",
+      "department": "Department of Chemistry",
+      "faculty": "Faculty of Science",
+      "discipline": "Chemistry",
+      "researchKeywords": [
+        "Analytical chemistry",
+        "Materials chemistry",
+        "Molecular biology",
+        "Biochemistry",
+        "4D Labs"
+      ],
+      "labSummary": "Works in analytical and materials chemistry, with joint links to 4D Labs and molecular biology/biochemistry.",
+      "email": "hhyu@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/chemistry/department/faculty-staff/profiles/research-faculty/hhyu.html",
+      "labUrl": "",
+      "courses": [
+        "Summer 2026 CHEM 122 General Chemistry II",
+        "Fall 2026 CHEM 210 Introduction to Analytical Chemistry",
+        "Fall 2026 CHEM 803 Lectures in Chemistry Research"
+      ],
+      "status": "public-signal",
+      "basis": "Public profile includes the pinyin-style name Hua-Zhong.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/chemistry/department/faculty-staff/profiles/research-faculty/hhyu.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "paul-li",
+      "name": "Paul C. H. Li",
+      "title": "Professor",
+      "rank": "Professor",
+      "department": "Department of Chemistry",
+      "faculty": "Faculty of Science",
+      "discipline": "Chemistry",
+      "researchKeywords": [
+        "Bioanalytical chemistry",
+        "Single-cell assays",
+        "Nanomaterial DNA assays",
+        "Microfluidics",
+        "Chemical analysis"
+      ],
+      "labSummary": "Uses analytical techniques and microfluidic nanotechnology for single-cell assays, DNA assays, and chemical/biochemical analysis.",
+      "email": "paulli@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/chemistry/department/faculty-staff/profiles/research-faculty/paulli.html",
+      "labUrl": "https://paulli1.wixsite.com/ligroup",
+      "courses": [
+        "Summer 2026 CHEM 126 General Chemistry Laboratory II",
+        "Fall 2026 CHEM 419 Special Topics in Analytical Chemistry",
+        "Fall 2026 CHEM 819 Special Topics in Analytical Chemistry"
+      ],
+      "status": "public-signal",
+      "basis": "SFU profile lists B.Sc. from University of Hong Kong and a Li Group research site.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/chemistry/department/faculty-staff/profiles/research-faculty/paulli.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "zuoguang-ye",
+      "name": "Zuo-guang Ye",
+      "title": "Distinguished Professor, Joint Affiliations with 4D Labs",
+      "rank": "Distinguished Professor",
+      "department": "Department of Chemistry",
+      "faculty": "Faculty of Science",
+      "discipline": "Chemistry",
+      "researchKeywords": [
+        "Solid state materials",
+        "Materials chemistry",
+        "4D Labs",
+        "Ferroelectrics",
+        "Functional materials"
+      ],
+      "labSummary": "Works on solid-state and functional materials, with links to materials chemistry and 4D Labs.",
+      "email": "zye@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/chemistry/department/faculty-staff/profiles/research-faculty/zye.html",
+      "labUrl": "",
+      "courses": [
+        "Summer 2026 CHEM 481 Undergraduate Research",
+        "Fall 2026 CHEM 340 Materials Chemistry"
+      ],
+      "status": "candidate",
+      "basis": "Public profile uses a Chinese pinyin-style name; official profile should be manually confirmed.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/chemistry/department/faculty-staff/profiles/research-faculty/zye.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "imin-chen",
+      "name": "Imin Chen",
+      "title": "Professor",
+      "rank": "Professor",
+      "department": "Department of Mathematics",
+      "faculty": "Faculty of Science",
+      "discipline": "Mathematics",
+      "researchKeywords": [
+        "Number theory",
+        "Arithmetic geometry",
+        "Modular curves",
+        "Galois representations",
+        "Modular forms",
+        "Diophantine equations"
+      ],
+      "labSummary": "Works in number theory and arithmetic geometry, including modular curves, Galois representations, and Diophantine equations.",
+      "email": "ichen@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/content/sfu/math/people/faculty/ichen.html",
+      "labUrl": "https://iminchen.org/",
+      "courses": [
+        "Fall 2026 MATH 450 Introduction to Topology",
+        "Fall 2026 MATH 750 Introduction to Topology"
+      ],
+      "status": "candidate",
+      "basis": "姓名线索；官方 profile 未直接说明中文背景，建议人工确认。",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/content/sfu/math/people/faculty/ichen.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "justin-chan",
+      "name": "Justin Chan",
+      "title": "Lecturer",
+      "rank": "Lecturer",
+      "department": "Department of Mathematics",
+      "faculty": "Faculty of Science",
+      "discipline": "Mathematics",
+      "researchKeywords": [
+        "Mathematics education",
+        "Calculus",
+        "Teaching",
+        "Undergraduate mathematics"
+      ],
+      "labSummary": "Primarily teaches undergraduate mathematics courses such as calculus and multivariable calculus.",
+      "email": "jhc34@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/math/people/faculty/jhc34.html",
+      "labUrl": "",
+      "courses": [
+        "Summer 2026 MATH 152 Calculus II",
+        "Fall 2026 MATH 157 Calculus I for the Social Sciences",
+        "Fall 2026 MATH 251 Calculus III"
+      ],
+      "status": "candidate",
+      "basis": "姓氏线索；官方 profile 未直接说明中文背景，建议人工确认。",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/math/people/faculty/jhc34.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "weiran-sun",
+      "name": "Weiran Sun",
+      "title": "Professor",
+      "rank": "Professor",
+      "department": "Department of Mathematics",
+      "faculty": "Faculty of Science",
+      "discipline": "Mathematics",
+      "researchKeywords": [
+        "Applied mathematics",
+        "Scientific computation",
+        "Numerical analysis",
+        "Mathematics"
+      ],
+      "labSummary": "Works in applied mathematics and scientific computation; public profile links to a personal research page.",
+      "email": "weirans@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/math/people/faculty/weirans.html",
+      "labUrl": "https://weiran-sun.github.io",
+      "courses": [],
+      "status": "candidate",
+      "basis": "姓名线索；官方 profile 未直接说明中文背景，建议人工确认。",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/math/people/faculty/weirans.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "amy-lee",
+      "name": "Amy Lee",
+      "title": "Assistant Professor, Michael Smith Health Research BC Scholar",
+      "rank": "Assistant Professor",
+      "department": "Department of Molecular Biology and Biochemistry",
+      "faculty": "Faculty of Science",
+      "discipline": "Molecular Biology and Biochemistry",
+      "researchKeywords": [
+        "Neonatal immune development",
+        "Neonatal sepsis",
+        "Antimicrobial resistance",
+        "Bacterial genomics",
+        "Multi-omics"
+      ],
+      "labSummary": "Studies neonatal immune development, neonatal sepsis, antimicrobial resistance, bacterial genomics, and multi-omics integration.",
+      "email": "ahl23@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/mbb/people/faculty/amy-lee.html",
+      "personalUrl": "",
+      "labUrl": "https://www.sfu.ca/mbb/research/featured-research/Amy-Lee-lab-page.html",
+      "courses": [
+        "Summer 2026 MBB 491 Directed Research I"
+      ],
+      "status": "review",
+      "basis": "Official SFU profile lists Amy Lee and research areas; Lee is ambiguous and no explicit Chinese/Huayu background signal was found, so this requires manual confirmation.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/mbb/people/faculty/amy-lee.html"
+        },
+        {
+          "label": "Department faculty directory",
+          "url": "https://www.sfu.ca/mbb/people/faculty.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "william-hsiao",
+      "name": "William Hsiao",
+      "title": "Associate Professor, Michael Smith Health Research BC Scholar",
+      "rank": "Associate Professor",
+      "department": "Department of Molecular Biology and Biochemistry",
+      "faculty": "Faculty of Science",
+      "discipline": "Molecular Biology and Biochemistry",
+      "researchKeywords": [
+        "Infectious diseases",
+        "One Health",
+        "Bioinformatics",
+        "Genomics",
+        "Public health",
+        "Knowledge engineering"
+      ],
+      "labSummary": "Leads interdisciplinary One Health research that combines bioinformatics, knowledge engineering, and genomic analysis for infectious disease and public health.",
+      "email": "wwhsiao@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/mbb/people/faculty/william-hsiao.html",
+      "personalUrl": "",
+      "labUrl": "https://www.sfu.ca/mbb/research/featured-research/Will-Hsiao-lab-page.html",
+      "courses": [],
+      "status": "candidate",
+      "basis": "Official SFU profile lists William Hsiao and research areas; no explicit Chinese/Huayu background statement was found in this pass.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/mbb/people/faculty/william-hsiao.html"
+        },
+        {
+          "label": "Department faculty directory",
+          "url": "https://www.sfu.ca/mbb/people/faculty.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "hoi-kwan-kero-lau",
+      "name": "Hoi-Kwan (Kero) Lau",
+      "title": "Assistant Professor, Canada Research Chair Tier 2",
+      "rank": "Assistant Professor",
+      "department": "Department of Physics",
+      "faculty": "Faculty of Science",
+      "discipline": "Physics",
+      "researchKeywords": [
+        "Quantum systems",
+        "Quantum optics",
+        "Optomechanics",
+        "Quantum technology",
+        "Quantum communication",
+        "Quantum sensing"
+      ],
+      "labSummary": "Researches engineered and hybrid quantum systems, continuous-variable quantum technologies, theoretical quantum optics, and quantum information.",
+      "email": "hoikwanl@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/physics/people/faculty/hoikwanl.html",
+      "personalUrl": "",
+      "labUrl": "https://www.sfu.ca/physics/laugroup/",
+      "courses": [
+        "Summer 2026 PHYS 121 Optics, Electricity and Magnetism"
+      ],
+      "status": "public-signal",
+      "basis": "SFU profile lists MPhil and BSc from the Chinese University of Hong Kong.",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/physics/people/faculty/hoikwanl.html"
+        },
+        {
+          "label": "Department faculty directory",
+          "url": "https://www.sfu.ca/physics/people/faculty.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "boxin-tang",
+      "name": "Boxin Tang",
+      "title": "Professor",
+      "rank": "Professor",
+      "department": "Department of Statistics & Actuarial Science",
+      "faculty": "Faculty of Science",
+      "discipline": "Statistics",
+      "researchKeywords": [
+        "Design of experiments",
+        "Industrial statistics",
+        "Linear models",
+        "Applied statistics"
+      ],
+      "labSummary": "Researches design of experiments and industrial statistics.",
+      "email": "boxint@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/stat-actsci/department/profiles/boxint.html",
+      "labUrl": "https://www.sfu.ca/~boxint/",
+      "courses": [
+        "Fall 2026 STAT 850 Linear Models and Applications"
+      ],
+      "status": "candidate",
+      "basis": "姓名线索；官方 profile 未提供教育背景，建议人工确认。",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/stat-actsci/department/profiles/boxint.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "cary-tsai",
+      "name": "Chi-Liang (Cary) Tsai",
+      "title": "Professor",
+      "rank": "Professor",
+      "department": "Department of Statistics & Actuarial Science",
+      "faculty": "Faculty of Science",
+      "discipline": "Statistics",
+      "researchKeywords": [
+        "Risk theory",
+        "Mortality models",
+        "Longevity risk",
+        "Stochastic processes",
+        "Insurance",
+        "Finance"
+      ],
+      "labSummary": "Works on actuarial science, risk theory, mortality/longevity models, and stochastic processes in insurance and finance.",
+      "email": "cltsai@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/stat-actsci/department/profiles/cltsai.html",
+      "labUrl": "https://www.sfu.ca/~cltsai/",
+      "courses": [
+        "Fall 2026 RISK 321 Fundamentals of Short-Term Insurance",
+        "Fall 2026 RISK 412 Advanced Models and Methods for Long-Term Insurance",
+        "Fall 2026 RISK 802 Advanced Models and Methods for Long-Term Insurance"
+      ],
+      "status": "candidate",
+      "basis": "中文拼音姓名线索；官方 profile 未提供教育背景，建议人工确认。",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/stat-actsci/department/profiles/cltsai.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "haolun-shi",
+      "name": "Haolun Shi",
+      "title": "Assistant Professor",
+      "rank": "Assistant Professor",
+      "department": "Department of Statistics & Actuarial Science",
+      "faculty": "Faculty of Science",
+      "discipline": "Statistics",
+      "researchKeywords": [
+        "Bayesian data analysis",
+        "Clinical trial design",
+        "Statistical learning",
+        "Ranking data",
+        "Functional data analysis",
+        "Sports statistics"
+      ],
+      "labSummary": "Works on Bayesian analysis, adaptive clinical trial designs, ranking data, functional data, and sports statistics.",
+      "email": "haoluns@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/stat-actsci/department/profiles/haoluns.html",
+      "labUrl": "https://haoluns.wordpress.com/",
+      "courses": [],
+      "status": "candidate",
+      "basis": "姓名线索；官方 profile 未提供教育背景，建议人工确认。",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/stat-actsci/department/profiles/haoluns.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "liangliang-wang",
+      "name": "Liangliang Wang",
+      "title": "Associate Professor",
+      "rank": "Associate Professor",
+      "department": "Department of Statistics & Actuarial Science",
+      "faculty": "Faculty of Science",
+      "discipline": "Statistics",
+      "researchKeywords": [
+        "Bayesian statistics",
+        "Monte Carlo methods",
+        "Functional data analysis",
+        "Mathematical statistics"
+      ],
+      "labSummary": "Researches Bayesian statistics, Monte Carlo methods, and functional data analysis.",
+      "email": "lwa68@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/stat-actsci/department/profiles/lwa68.html",
+      "labUrl": "https://www.sfu.ca/~lwa68",
+      "courses": [
+        "Summer 2026 STAT 203 Introduction to Statistics for the Social Sciences",
+        "Summer 2026 STAT 270 Introduction to Probability and Statistics",
+        "Fall 2026 STAT 330 Introduction to Mathematical Statistics"
+      ],
+      "status": "candidate",
+      "basis": "姓名线索；官方 profile 未提供教育背景，建议人工确认。",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/stat-actsci/department/profiles/lwa68.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "lin-zhang",
+      "name": "Lin Zhang",
+      "title": "Assistant Professor",
+      "rank": "Assistant Professor",
+      "department": "Department of Statistics & Actuarial Science",
+      "faculty": "Faculty of Science",
+      "discipline": "Statistics",
+      "researchKeywords": [
+        "Applied statistics",
+        "Modern statistical methods",
+        "Statistics"
+      ],
+      "labSummary": "Teaches and researches modern methods in applied statistics; more profile detail should be confirmed manually.",
+      "email": "lza177@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/stat-actsci/department/profiles/zhang-lin.html",
+      "labUrl": "",
+      "courses": [
+        "Fall 2026 STAT 852 Modern Methods in Applied Statistics"
+      ],
+      "status": "candidate",
+      "basis": "姓名线索；官方 profile 公开信息较少，建议人工确认。",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/stat-actsci/department/profiles/zhang-lin.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "id": "x-joan-hu",
+      "name": "X. Joan Hu",
+      "title": "Professor",
+      "rank": "Professor",
+      "department": "Department of Statistics & Actuarial Science",
+      "faculty": "Faculty of Science",
+      "discipline": "Statistics",
+      "researchKeywords": [
+        "Complex data structures",
+        "Nonparametric analysis",
+        "Semiparametric analysis",
+        "Biomedical research",
+        "Study design"
+      ],
+      "labSummary": "Researches statistical methods for complex data structures and biomedical study design and analysis.",
+      "email": "joanh@sfu.ca",
+      "sfuUrl": "https://www.sfu.ca/stat-actsci/department/profiles/joanh.html",
+      "labUrl": "https://www.sfu.ca/~joanh/",
+      "courses": [
+        "Fall 2026 STAT 285 Intermediate Probability and Statistics",
+        "Fall 2026 STAT 305 Introduction to Biostatistical Methods for Health Sciences",
+        "Fall 2026 STAT 605 Biostatistical Methods"
+      ],
+      "status": "candidate",
+      "basis": "姓名线索；官方 profile 未提供教育背景，建议人工确认。",
+      "sources": [
+        {
+          "label": "SFU profile",
+          "url": "https://www.sfu.ca/stat-actsci/department/profiles/joanh.html"
+        }
+      ],
+      "lastChecked": "2026-07-06"
+    }
+  ],
+  "coverage": [
+    {
+      "faculty": "University-wide",
+      "department": "Faculties & Departments",
+      "status": "directory",
+      "notes": "Used as the top-level source for the faculty/department coverage model.",
+      "source": "https://www.sfu.ca/programs/faculties-departments.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Applied Sciences",
+      "department": "School of Computing Science",
+      "status": "expanded",
+      "notes": "Existing data retained; official faculty profiles were already included in the first release.",
+      "source": "https://www.sfu.ca/fas/computing/people/faculty.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Applied Sciences",
+      "department": "School of Engineering Science",
+      "status": "expanded",
+      "notes": "Existing data retained from first release.",
+      "source": "https://www.sfu.ca/fas/engineering/people/faculty.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Applied Sciences",
+      "department": "School of Mechatronic Systems Engineering",
+      "status": "expanded",
+      "notes": "Existing data retained from first release.",
+      "source": "https://www.sfu.ca/fas/mse/people/faculty.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Applied Sciences",
+      "department": "School of Sustainable Energy Engineering",
+      "status": "not-yet-reviewed",
+      "notes": "Listed by SFU directory; needs dedicated review in the next pass.",
+      "source": "https://www.sfu.ca/programs/faculties-departments.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Beedie School of Business",
+      "department": "Beedie School of Business",
+      "status": "expanded",
+      "notes": "Existing data retained from first release.",
+      "source": "https://beedie.sfu.ca/faculty-staff",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Communication, Art and Technology",
+      "department": "School of Communication",
+      "status": "expanded",
+      "notes": "Faculty directory reviewed; two records added/updated with cautious status labels.",
+      "source": "https://www.sfu.ca/communication/people/faculty.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Communication, Art and Technology",
+      "department": "School of Interactive Arts and Technology",
+      "status": "searched-no-added-records",
+      "notes": "Official faculty page checked; no new sufficiently supported record added in this pass.",
+      "source": "https://www.sfu.ca/siat/people/faculty.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Communication, Art and Technology",
+      "department": "School for the Contemporary Arts",
+      "status": "not-yet-reviewed",
+      "notes": "Listed by SFU directory; needs dedicated review.",
+      "source": "https://www.sfu.ca/programs/faculties-departments.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Communication, Art and Technology",
+      "department": "Publishing",
+      "status": "not-yet-reviewed",
+      "notes": "Listed by SFU directory; needs dedicated review.",
+      "source": "https://www.sfu.ca/programs/faculties-departments.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Arts and Social Sciences",
+      "department": "Department of Sociology and Anthropology",
+      "status": "expanded",
+      "notes": "Official faculty page reviewed; Jie Yang added with public education/research signals.",
+      "source": "https://www.sfu.ca/sociology-anthropology/people/faculty.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Arts and Social Sciences",
+      "department": "Department of Linguistics",
+      "status": "expanded",
+      "notes": "Official faculty profiles reviewed; Yue Wang and Henny Yeung added as candidates.",
+      "source": "https://www.sfu.ca/linguistics/about/people/faculty.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Arts and Social Sciences",
+      "department": "Department of Psychology",
+      "status": "expanded",
+      "notes": "Official current faculty page reviewed; Sally Xie added as candidate.",
+      "source": "https://www.sfu.ca/psychology/about/people/current-faculty.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Arts and Social Sciences",
+      "department": "Department of Political Science",
+      "status": "searched-no-added-records",
+      "notes": "Official faculty page checked; no new sufficiently supported Chinese/Huayu-background signal record added.",
+      "source": "https://www.sfu.ca/politics/people/faculty.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Arts and Social Sciences",
+      "department": "Economics, English, French, History, Humanities, Philosophy, Public Policy, Criminology, International Studies, World Languages and related programs",
+      "status": "not-yet-reviewed",
+      "notes": "Listed by SFU directory; needs a future department-by-department pass.",
+      "source": "https://www.sfu.ca/programs/faculties-departments.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Education",
+      "department": "Faculty of Education",
+      "status": "partial",
+      "notes": "Faculty directory reviewed at a high level; no new record added without stronger public signals.",
+      "source": "https://www.sfu.ca/education/faculty-research/faculty-directory.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Environment",
+      "department": "Department of Archaeology",
+      "status": "expanded",
+      "notes": "Official faculty page reviewed; Dongya Yang added with public education signal.",
+      "source": "https://www.sfu.ca/archaeology/about/people/faculty.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Environment",
+      "department": "Geography, Resource and Environmental Management, Environmental Science, Sustainable Community Development",
+      "status": "not-yet-reviewed",
+      "notes": "Listed by SFU directory; needs dedicated review.",
+      "source": "https://www.sfu.ca/programs/faculties-departments.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Health Sciences",
+      "department": "Faculty of Health Sciences",
+      "status": "expanded",
+      "notes": "Official faculty directory reviewed; Hui Xie added with public education signal.",
+      "source": "https://www.sfu.ca/fhs/about/people/faculty.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Science",
+      "department": "Department of Biological Sciences",
+      "status": "expanded",
+      "notes": "Official faculty page reviewed; Melissa Chen and Kevin Lam added as candidates.",
+      "source": "https://www.sfu.ca/biology/people/faculty.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Science",
+      "department": "Department of Molecular Biology and Biochemistry",
+      "status": "expanded",
+      "notes": "Official faculty page reviewed; William Hsiao and Amy Lee added cautiously.",
+      "source": "https://www.sfu.ca/mbb/people/faculty.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Science",
+      "department": "Department of Physics",
+      "status": "expanded",
+      "notes": "Official faculty page reviewed; Hoi-Kwan Lau added with public Hong Kong education signal.",
+      "source": "https://www.sfu.ca/physics/people/faculty.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Science",
+      "department": "Department of Earth Sciences",
+      "status": "searched-no-added-records",
+      "notes": "Official faculty page checked; no new sufficiently supported record added in this pass.",
+      "source": "https://www.sfu.ca/earth-sciences/people/faculty.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Science",
+      "department": "Chemistry, Mathematics, Statistics and Actuarial Science",
+      "status": "expanded",
+      "notes": "Existing data retained from first release.",
+      "source": "https://www.sfu.ca/programs/faculties-departments.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Science",
+      "department": "Biomedical Physiology and Kinesiology",
+      "status": "not-yet-reviewed",
+      "notes": "Listed by SFU directory; needs dedicated review.",
+      "source": "https://www.sfu.ca/programs/faculties-departments.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "SFU Stephens Family School of Medicine",
+      "department": "School of Medicine",
+      "status": "not-yet-reviewed",
+      "notes": "Listed by SFU directory; public faculty/staff structure is still developing and needs later review.",
+      "source": "https://www.sfu.ca/programs/faculties-departments.html",
+      "lastChecked": "2026-07-06"
+    },
+    {
+      "faculty": "Faculty of Graduate Studies",
+      "department": "Faculty of Graduate Studies",
+      "status": "out-of-scope",
+      "notes": "Administrative faculty, not a primary teaching/research department for this index.",
+      "source": "https://www.sfu.ca/programs/faculties-departments.html",
+      "lastChecked": "2026-07-06"
     }
   ]
 }
